@@ -4,7 +4,9 @@
 #include "UserBase.h"
 #include "Authenticator.h"
 #include "Logger.h"
-
+/**
+ * @brief Класс обработки данных и вычислений
+ */
 class DataProcessor {
 private:
     UserBase& users;

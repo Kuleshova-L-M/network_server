@@ -1,7 +1,9 @@
 #pragma once
 #include <string>
 #include <map>
-
+/**
+ * @brief Класс базы данных пользователей
+ */
 class UserBase {
 private:
     std::map<std::string, std::string> users;

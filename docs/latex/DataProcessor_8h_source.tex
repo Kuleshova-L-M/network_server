@@ -1,0 +1,25 @@
+\doxysection{Data\+Processor.\+h}
+\hypertarget{DataProcessor_8h_source}{}\label{DataProcessor_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}UserBase.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}Authenticator.h"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}Logger.h"{}}}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classDataProcessor}{DataProcessor}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00012\ \ \ \ \ \mbox{\hyperlink{classUserBase}{UserBase}}\&\ users;}
+\DoxyCodeLine{00013\ \ \ \ \ \mbox{\hyperlink{classAuthenticator}{Authenticator}}\&\ auth;}
+\DoxyCodeLine{00014\ \ \ \ \ \mbox{\hyperlink{classLogger}{Logger}}\&\ logger;}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classDataProcessor}{DataProcessor}}(\mbox{\hyperlink{classUserBase}{UserBase}}\&\ u,\ \mbox{\hyperlink{classAuthenticator}{Authenticator}}\&\ a,\ \mbox{\hyperlink{classLogger}{Logger}}\&\ l);}
+\DoxyCodeLine{00018\ \ \ \ \ }
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{comment}{//добавили\ static\ и\ сделали\ public}}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keyword}{static}\ int32\_t\ calcProduct(\textcolor{keyword}{const}\ std::vector<uint32\_t>\&\ data);\ }
+\DoxyCodeLine{00021\ \ \ \ \ }
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{void}\ process(\textcolor{keywordtype}{int}\ socket);}
+\DoxyCodeLine{00023\ \};}
+
+\end{DoxyCode}

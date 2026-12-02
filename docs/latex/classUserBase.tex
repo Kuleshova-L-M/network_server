@@ -1,0 +1,38 @@
+\doxysection{Класс User\+Base}
+\hypertarget{classUserBase}{}\label{classUserBase}\index{UserBase@{UserBase}}
+
+
+Класс базы данных пользователей  
+
+
+
+
+{\ttfamily \#include $<$User\+Base.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classUserBase_aa764231393792d501bd03b61345e60b3}\label{classUserBase_aa764231393792d501bd03b61345e60b3} 
+void {\bfseries load} (const std\+::string \&file)
+\item 
+\Hypertarget{classUserBase_adc035f90426e5f425e5a570f0b140ece}\label{classUserBase_adc035f90426e5f425e5a570f0b140ece} 
+bool {\bfseries check\+User} (const std\+::string \&login) const
+\item 
+\Hypertarget{classUserBase_ad06c6c29377bbfe595d6661e3be2dd39}\label{classUserBase_ad06c6c29377bbfe595d6661e3be2dd39} 
+std\+::string {\bfseries get\+Pass} (const std\+::string \&login) const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classUserBase_ad42979903c24cc8dadb6cdd57253e6bd}\label{classUserBase_ad42979903c24cc8dadb6cdd57253e6bd} 
+std\+::map$<$ std\+::string, std\+::string $>$ {\bfseries users}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс базы данных пользователей 
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+User\+Base.\+h\item 
+User\+Base.\+cpp\end{DoxyCompactItemize}

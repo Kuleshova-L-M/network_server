@@ -4,7 +4,9 @@
 #include <boost/program_options.hpp>
 
 namespace po = boost::program_options;
-
+/**
+ * @brief Класс обработки параметров командной строки и конфигурации
+ */
 class ConfigHandler {
 private:
     std::string configFile;

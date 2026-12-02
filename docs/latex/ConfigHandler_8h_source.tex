@@ -1,0 +1,25 @@
+\doxysection{Config\+Handler.\+h}
+\hypertarget{ConfigHandler_8h_source}{}\label{ConfigHandler_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <boost/program\_options.hpp>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{keyword}{namespace\ }po\ =\ boost::program\_options;}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classConfigHandler}{ConfigHandler}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00012\ \ \ \ \ std::string\ configFile;}
+\DoxyCodeLine{00013\ \ \ \ \ std::string\ logFile;}
+\DoxyCodeLine{00014\ \ \ \ \ uint16\_t\ port;}
+\DoxyCodeLine{00015\ \ \ \ \ po::options\_description\ desc;}
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classConfigHandler}{ConfigHandler}}();}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{bool}\ parse(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}*\ argv[]);}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{void}\ printHelp()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00020\ \ \ \ \ std::string\ getConfigFile()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ configFile;\ \}}
+\DoxyCodeLine{00021\ \ \ \ \ std::string\ getLogFile()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ logFile;\ \}}
+\DoxyCodeLine{00022\ \ \ \ \ uint16\_t\ getPort()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ port;\ \}}
+\DoxyCodeLine{00023\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,9 @@
+<map id="DataProcessor" name="DataProcessor">
+<area shape="rect" id="Node000001" title="Класс обработки данных и вычислений" alt="" coords="111,93,227,119"/>
+<area shape="rect" id="Node000002" href="$classUserBase.html" title="Класс базы данных пользователей" alt="" coords="5,5,89,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,37,154,91,151,95,74,41"/>
+<area shape="rect" id="Node000003" href="$classAuthenticator.html" title="Класс аутентификации клиентов" alt="" coords="113,5,224,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,45,171,93,166,93,166,45"/>
+<area shape="rect" id="Node000004" href="$classLogger.html" title="Класс журнала работы" alt="" coords="249,5,315,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="258,41,186,95,182,91,254,37"/>
+</map>

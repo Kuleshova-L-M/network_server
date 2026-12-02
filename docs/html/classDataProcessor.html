@@ -1,0 +1,140 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Сетевой сервер vcalc_server: Класс DataProcessor</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Сетевой сервер vcalc_server<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Программная реализация сетевого сервера</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classDataProcessor-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс DataProcessor</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс обработки данных и вычислений  
+ <a href="classDataProcessor.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="DataProcessor_8h_source.html">DataProcessor.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса DataProcessor:</div>
+<div class="dyncontent">
+<div class="center"><img src="classDataProcessor__coll__graph.png" border="0" usemap="#aDataProcessor_coll__map" alt="Collaboration graph"/></div>
+<map name="aDataProcessor_coll__map" id="aDataProcessor_coll__map">
+<area shape="rect" title="Класс обработки данных и вычислений" alt="" coords="111,93,227,119"/>
+<area shape="rect" href="classUserBase.html" title="Класс базы данных пользователей" alt="" coords="5,5,89,31"/>
+<area shape="poly" title=" " alt="" coords="77,37,154,91,151,95,74,41"/>
+<area shape="rect" href="classAuthenticator.html" title="Класс аутентификации клиентов" alt="" coords="113,5,224,31"/>
+<area shape="poly" title=" " alt="" coords="171,45,171,93,166,93,166,45"/>
+<area shape="rect" href="classLogger.html" title="Класс журнала работы" alt="" coords="249,5,315,31"/>
+<area shape="poly" title=" " alt="" coords="258,41,186,95,182,91,254,37"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">см. легенду</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a27d99ed1b854f8be3f92b3aeef958824" id="r_a27d99ed1b854f8be3f92b3aeef958824"><td class="memItemLeft" align="right" valign="top"><a id="a27d99ed1b854f8be3f92b3aeef958824" name="a27d99ed1b854f8be3f92b3aeef958824"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DataProcessor</b> (<a class="el" href="classUserBase.html">UserBase</a> &amp;u, <a class="el" href="classAuthenticator.html">Authenticator</a> &amp;a, <a class="el" href="classLogger.html">Logger</a> &amp;l)</td></tr>
+<tr class="separator:a27d99ed1b854f8be3f92b3aeef958824"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2244360372691078c7b375022524e9f8" id="r_a2244360372691078c7b375022524e9f8"><td class="memItemLeft" align="right" valign="top"><a id="a2244360372691078c7b375022524e9f8" name="a2244360372691078c7b375022524e9f8"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>process</b> (int socket)</td></tr>
+<tr class="separator:a2244360372691078c7b375022524e9f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:addd24f32973ce98fbfdc93e36ef53a2b" id="r_addd24f32973ce98fbfdc93e36ef53a2b"><td class="memItemLeft" align="right" valign="top"><a id="addd24f32973ce98fbfdc93e36ef53a2b" name="addd24f32973ce98fbfdc93e36ef53a2b"></a>
+static int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>calcProduct</b> (const std::vector&lt; uint32_t &gt; &amp;data)</td></tr>
+<tr class="separator:addd24f32973ce98fbfdc93e36ef53a2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a064bef5e0f275378ac660662b50077fd" id="r_a064bef5e0f275378ac660662b50077fd"><td class="memItemLeft" align="right" valign="top"><a id="a064bef5e0f275378ac660662b50077fd" name="a064bef5e0f275378ac660662b50077fd"></a>
+<a class="el" href="classUserBase.html">UserBase</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>users</b></td></tr>
+<tr class="separator:a064bef5e0f275378ac660662b50077fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e5184c44b37731812a9014013ef7739" id="r_a1e5184c44b37731812a9014013ef7739"><td class="memItemLeft" align="right" valign="top"><a id="a1e5184c44b37731812a9014013ef7739" name="a1e5184c44b37731812a9014013ef7739"></a>
+<a class="el" href="classAuthenticator.html">Authenticator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>auth</b></td></tr>
+<tr class="separator:a1e5184c44b37731812a9014013ef7739"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6bb36dbd65d88d0941c378b6093eb3de" id="r_a6bb36dbd65d88d0941c378b6093eb3de"><td class="memItemLeft" align="right" valign="top"><a id="a6bb36dbd65d88d0941c378b6093eb3de" name="a6bb36dbd65d88d0941c378b6093eb3de"></a>
+<a class="el" href="classLogger.html">Logger</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>logger</b></td></tr>
+<tr class="separator:a6bb36dbd65d88d0941c378b6093eb3de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс обработки данных и вычислений </p>
+</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="DataProcessor_8h_source.html">DataProcessor.h</a></li>
+<li><b>DataProcessor.cpp</b></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

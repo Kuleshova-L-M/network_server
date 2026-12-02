@@ -1,7 +1,9 @@
 #pragma once
 #include <string>
 #include "UserBase.h"
-
+/**
+ * @brief Класс аутентификации клиентов
+ */
 class Authenticator {
 public:
     std::string genSalt() const;

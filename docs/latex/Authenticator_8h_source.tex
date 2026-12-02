@@ -1,0 +1,14 @@
+\doxysection{Authenticator.\+h}
+\hypertarget{Authenticator_8h_source}{}\label{Authenticator_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}UserBase.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAuthenticator}{Authenticator}}\ \{}
+\DoxyCodeLine{00008\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00009\ \ \ \ \ std::string\ genSalt()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00010\ \ \ \ \ std::string\ calcHash(\textcolor{keyword}{const}\ std::string\&\ salt,\ \textcolor{keyword}{const}\ std::string\&\ pass)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordtype}{bool}\ checkAuth(\textcolor{keyword}{const}\ std::string\&\ login,\ \textcolor{keyword}{const}\ std::string\&\ clientHash,\ \textcolor{keyword}{const}\ std::string\&\ salt,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classUserBase}{UserBase}}\&\ users)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00012\ \};}
+
+\end{DoxyCode}

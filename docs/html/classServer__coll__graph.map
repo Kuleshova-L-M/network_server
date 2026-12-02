@@ -1,0 +1,16 @@
+<map id="Server" name="Server">
+<area shape="rect" id="Node000001" title="Класс сетевого сервера" alt="" coords="264,181,328,207"/>
+<area shape="rect" id="Node000002" href="$classConfigHandler.html" title="Класс обработки параметров командной строки и конфигурации" alt="" coords="5,93,120,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,129,92,143,107,155,146,172,189,183,264,190,263,196,188,188,145,178,104,160,88,147,75,132"/>
+<area shape="rect" id="Node000003" href="$classLogger.html" title="Класс журнала работы" alt="" coords="185,5,252,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="201,43,181,79,178,99,182,118,199,139,220,156,265,180,263,185,217,161,195,142,178,120,172,99,176,78,197,40"/>
+<area shape="rect" id="Node000006" href="$classDataProcessor.html" title="Класс обработки данных и вычислений" alt="" coords="238,93,354,119"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="240,39,287,91,283,95,236,43"/>
+<area shape="rect" id="Node000004" href="$classUserBase.html" title="Класс базы данных пользователей" alt="" coords="434,5,518,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="465,44,426,102,399,133,367,160,324,183,321,179,364,155,395,129,422,98,461,41"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="441,39,322,95,319,91,438,34"/>
+<area shape="rect" id="Node000005" href="$classAuthenticator.html" title="Класс аутентификации клиентов" alt="" coords="283,5,394,31"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="356,42,369,78,372,99,368,120,358,139,344,157,315,183,311,179,340,153,353,136,363,118,366,99,364,80,351,44"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="329,44,304,94,300,92,324,42"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="299,133,299,181,293,181,293,133"/>
+</map>

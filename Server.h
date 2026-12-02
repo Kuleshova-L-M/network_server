@@ -5,7 +5,9 @@
 #include "UserBase.h"
 #include "Authenticator.h"
 #include "DataProcessor.h"
-
+/**
+ * @brief Класс сетевого сервера
+ */
 class Server {
 private:
     int server_socket;

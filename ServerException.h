@@ -1,7 +1,9 @@
 #pragma once
 #include <exception>
 #include <string>
-
+/**
+ * @brief Класс исключений сервера
+ */
 class ServerException : public std::exception {
 private:
     std::string msg;
