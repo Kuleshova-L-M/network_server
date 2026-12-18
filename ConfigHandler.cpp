@@ -12,6 +12,8 @@ ConfigHandler::ConfigHandler()
 }
 
 bool ConfigHandler::parse(int argc, char* argv[]) {
+    if (argc <= 1) { printHelp(); return false; }
+
     po::variables_map vm;
     try {
         po::store(po::parse_command_line(argc, argv, desc), vm);

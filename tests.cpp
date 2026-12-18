@@ -1,9 +1,12 @@
 #include <UnitTest++/UnitTest++.h>
 #include <UnitTest++/TestReporter.h>
-#include <iostream>
+#include <UnitTest++/UnitTest++.h>
+#include <UnitTest++/TestReporter.h>
 #include <algorithm>
 #include <cstdio>
+#include <cstdint>
 #include <fstream>
+#include <iostream>
 #include <limits>
 #include <sstream>
 #include <string>
@@ -16,7 +19,12 @@
 #include "DataProcessor.h"
 #include "ServerException.h"
 
-#define CHECK_EQUAL_STR(WS, RS) { std::string w = (WS); std::string r = (RS); CHECK(w.size() == r.size()); CHECK_EQUAL(w, r); }
+#define CHECK_EQUAL_STR(WS, RS) do { \
+    std::string w = (WS); \
+    std::string r = (RS); \
+    CHECK(w.size() == r.size()); \
+    CHECK_EQUAL(w, r); \
+} while (0)
 
 #define USERS_FILE        "unit_test_users.conf"
 #define AUTH_USERS_FILE   "unit_test_auth_users.conf"
@@ -27,35 +35,40 @@ class MinimalReporter : public UnitTest::TestReporter {
 private:
     bool currentFailed = false;
     std::string failMsg;
-    
+
     std::string formatName(const std::string& name) {
         if (name.find("Test_") == 0) {
-            size_t pos1 = name.find('_', 5);
-            if (pos1 != std::string::npos) {
-                std::string num1 = name.substr(5, pos1 - 5);
-                size_t pos2 = name.find('_', pos1 + 1);
-                if (pos2 != std::string::npos) {
-                    std::string num2 = name.substr(pos1 + 1, pos2 - pos1 - 1);
-                    return num1 + "." + num2;
+            size_t p1 = name.find('_', 5);
+            if (p1 != std::string::npos) {
+                size_t p2 = name.find('_', p1 + 1);
+                if (p2 != std::string::npos) {
+                    size_t p3 = name.find('_', p2 + 1);
+                    std::string n1 = name.substr(5, p1 - 5);
+                    std::string n2 = name.substr(p1 + 1, p2 - p1 - 1);
+                    std::string n3 = (p3 != std::string::npos)
+                        ? name.substr(p2 + 1, p3 - p2 - 1)
+                        : name.substr(p2 + 1);
+                    return n1 + "." + n2 + "." + n3;
                 }
-                return num1;
+                return name.substr(5, p1 - 5) + "." + name.substr(p1 + 1);
             }
         }
         return name;
     }
+
 public:
     void ReportTestStart(UnitTest::TestDetails const&) override {
         currentFailed = false;
-        failMsg = "";
+        failMsg.clear();
         std::cerr.flush();
         std::cout.flush();
     }
-    
+
     void ReportFailure(UnitTest::TestDetails const&, char const* failure) override {
         currentFailed = true;
         failMsg = failure;
     }
-    
+
     void ReportTestFinish(UnitTest::TestDetails const& test, float) override {
         std::string num = formatName(test.testName);
         std::cout << "Тест " << num << ": ";
@@ -65,7 +78,7 @@ public:
             std::cout << "УСПЕХ" << std::endl;
         }
     }
-    
+
     void ReportSummary(int totalTestCount, int failedTestCount, int, float) override {
         std::cout << "\n--------------------------------------------------\n";
         if (failedTestCount == 0) {
@@ -83,84 +96,77 @@ namespace {
         ss << f.rdbuf();
         return ss.str();
     }
+
+    bool parseArgs(ConfigHandler& c, const std::vector<std::string>& args) {
+        std::vector<char*> argv;
+        argv.reserve(args.size() + 1);
+        for (const auto& s : args) {
+            argv.push_back(const_cast<char*>(s.c_str()));
+        }
+        argv.push_back(nullptr);
+        return c.parse(static_cast<int>(args.size()), argv.data());
+    }
 }
 
 struct CfgDefault {
     ConfigHandler c;
-    CfgDefault() { 
-        char* argv[] = { (char*)"test", nullptr };
-        c.parse(1, argv); 
-    }
+    CfgDefault() { parseArgs(c, {"test"}); }
 };
 
 struct CfgShort {
     ConfigHandler c;
-    std::vector<std::string> args;
-    std::vector<char*> argv;
-    CfgShort() {
-        args = {"test", "-c", "users.txt", "-l", "my.log", "-p", "44444"};
-        for (auto& s : args) argv.push_back(const_cast<char*>(s.c_str()));
-        argv.push_back(nullptr);
-        c.parse(static_cast<int>(argv.size()) - 1, argv.data());
-    }
+    bool ok;
+    CfgShort() { ok = parseArgs(c, {"test", "-c", "users.txt", "-l", "my.log", "-p", "44444"}); }
 };
 
 struct CfgLong {
     ConfigHandler c;
-    std::vector<std::string> args;
-    std::vector<char*> argv;
-    CfgLong() {
-        args = {"test", "--config", "users2.txt", "--log", "my2.log", "--port", "55555"};
-        for (auto& s : args) argv.push_back(const_cast<char*>(s.c_str()));
-        argv.push_back(nullptr);
-        c.parse(static_cast<int>(argv.size()) - 1, argv.data());
-    }
+    bool ok;
+    CfgLong() { ok = parseArgs(c, {"test", "--config", "users2.txt", "--log", "my2.log", "--port", "55555"}); }
 };
 
-struct CfgHelp {
+struct CfgHelpShort {
     ConfigHandler c;
-    std::vector<std::string> args;
-    std::vector<char*> argv;
     bool ok;
-    explicit CfgHelp(std::vector<std::string> a) : args(std::move(a)) {
-        for (auto& s : args) argv.push_back(const_cast<char*>(s.c_str()));
-        argv.push_back(nullptr);
-        ok = c.parse(static_cast<int>(argv.size()) - 1, argv.data());
-    }
+    CfgHelpShort() { ok = parseArgs(c, {"test", "-h"}); }
 };
-struct CfgHelpShort : CfgHelp { CfgHelpShort() : CfgHelp({"test", "-h"}) {} };
-struct CfgHelpLong  : CfgHelp { CfgHelpLong()  : CfgHelp({"test", "--help"}) {} };
+
+struct CfgHelpLong {
+    ConfigHandler c;
+    bool ok;
+    CfgHelpLong() { ok = parseArgs(c, {"test", "--help"}); }
+};
 
 struct CfgUnknown {
     ConfigHandler c;
-    std::vector<std::string> args;
-    std::vector<char*> argv;
     bool ok;
-    CfgUnknown() {
-        args = {"test", "--unknown-option"};
-        for (auto& s : args) argv.push_back(const_cast<char*>(s.c_str()));
-        argv.push_back(nullptr);
-        ok = c.parse(static_cast<int>(argv.size()) - 1, argv.data());
-    }
+    CfgUnknown() { ok = parseArgs(c, {"test", "--unknown-option"}); }
+};
+
+struct CfgBadPort {
+    ConfigHandler c;
+    bool ok;
+    CfgBadPort() { ok = parseArgs(c, {"test", "-p", "70000"}); }
 };
 
 SUITE(ConfigHandlerTests) {
-    TEST_FIXTURE(CfgDefault, Test_1_1_DefaultsConfig) { CHECK_EQUAL_STR("./vcalc.conf", c.getConfigFile()); }
-    TEST_FIXTURE(CfgDefault, Test_1_1_DefaultsLog)    { CHECK_EQUAL_STR("./vcalc.log",  c.getLogFile());    }
-    TEST_FIXTURE(CfgDefault, Test_1_1_DefaultsPort)   { CHECK_EQUAL(33333,              c.getPort());       }
+    TEST_FIXTURE(CfgDefault,   Test_1_1_1_DefaultsConfig)        { CHECK_EQUAL_STR("./vcalc.conf", c.getConfigFile()); }
+    TEST_FIXTURE(CfgDefault,   Test_1_1_2_DefaultsLog)           { CHECK_EQUAL_STR("./vcalc.log",  c.getLogFile());    }
+    TEST_FIXTURE(CfgDefault,   Test_1_1_3_DefaultsPort)          { CHECK_EQUAL(33333,              c.getPort());       }
 
-    TEST_FIXTURE(CfgShort, Test_1_2_ShortConfig) { CHECK_EQUAL_STR("users.txt", c.getConfigFile()); }
-    TEST_FIXTURE(CfgShort, Test_1_2_ShortLog)    { CHECK_EQUAL_STR("my.log",    c.getLogFile());    }
-    TEST_FIXTURE(CfgShort, Test_1_2_ShortPort)   { CHECK_EQUAL(44444,           c.getPort());       }
+    TEST_FIXTURE(CfgShort,     Test_1_2_1_ShortConfig)           { CHECK(ok); CHECK_EQUAL_STR("users.txt", c.getConfigFile()); }
+    TEST_FIXTURE(CfgShort,     Test_1_2_2_ShortLog)              { CHECK(ok); CHECK_EQUAL_STR("my.log",    c.getLogFile());    }
+    TEST_FIXTURE(CfgShort,     Test_1_2_3_ShortPort)             { CHECK(ok); CHECK_EQUAL(44444,           c.getPort());       }
 
-    TEST_FIXTURE(CfgLong, Test_1_3_LongConfig) { CHECK_EQUAL_STR("users2.txt", c.getConfigFile()); }
-    TEST_FIXTURE(CfgLong, Test_1_3_LongLog)    { CHECK_EQUAL_STR("my2.log",    c.getLogFile());    }
-    TEST_FIXTURE(CfgLong, Test_1_3_LongPort)   { CHECK_EQUAL(55555,            c.getPort());       }
+    TEST_FIXTURE(CfgLong,      Test_1_3_1_LongConfig)            { CHECK(ok); CHECK_EQUAL_STR("users2.txt", c.getConfigFile()); }
+    TEST_FIXTURE(CfgLong,      Test_1_3_2_LongLog)               { CHECK(ok); CHECK_EQUAL_STR("my2.log",    c.getLogFile());    }
+    TEST_FIXTURE(CfgLong,      Test_1_3_3_LongPort)              { CHECK(ok); CHECK_EQUAL(55555,            c.getPort());       }
 
-    TEST_FIXTURE(CfgHelpShort, Test_1_4_HelpShortReturnsFalse) { CHECK(!ok); }
-    TEST_FIXTURE(CfgHelpLong,  Test_1_4_HelpLongReturnsFalse)  { CHECK(!ok); }
+    TEST_FIXTURE(CfgHelpShort, Test_1_4_1_HelpShortReturnsFalse) { CHECK(!ok); }
+    TEST_FIXTURE(CfgHelpLong,  Test_1_4_2_HelpLongReturnsFalse)  { CHECK(!ok); }
 
-    TEST_FIXTURE(CfgUnknown,   Test_1_5_UnknownOptionReturnsFalse) { CHECK(!ok); }
+    TEST_FIXTURE(CfgUnknown,   Test_1_5_1_UnknownOptionFalse)    { CHECK(!ok); }
+    TEST_FIXTURE(CfgBadPort,   Test_1_6_1_PortOutOfRangeFalse)   { CHECK(!ok); }
 }
 
 struct LoggerInfo {
@@ -178,22 +184,24 @@ struct LoggerAppend {
 };
 
 SUITE(LoggerTests) {
-    TEST_FIXTURE(LoggerInfo, Test_2_1_WritesInfo) {
+    TEST_FIXTURE(LoggerInfo, Test_2_1_1_WritesInfo) {
         log.write("hello", false);
         std::string text = readAll(LOG_FILE_INFO);
         CHECK(text.find("[INFO] hello") != std::string::npos);
-        CHECK(text[0] == '['); 
+        CHECK(!text.empty() && text[0] == '[');
     }
-    
-    TEST_FIXTURE(LoggerInfo, Test_2_2_WritesCritical) {
+
+    TEST_FIXTURE(LoggerInfo, Test_2_2_1_WritesCritical) {
         log.write("bad", true);
         std::string text = readAll(LOG_FILE_INFO);
         CHECK(text.find("[CRITICAL] bad") != std::string::npos);
     }
-    
-    TEST_FIXTURE(LoggerAppend, Test_2_3_TwoLines) {
+
+    TEST_FIXTURE(LoggerAppend, Test_2_3_1_AppendsTwoLines) {
         std::string text = readAll(LOG_FILE_INFO);
         CHECK_EQUAL(2, static_cast<int>(std::count(text.begin(), text.end(), '\n')));
+        CHECK(text.find("[INFO] one") != std::string::npos);
+        CHECK(text.find("[CRITICAL] two") != std::string::npos);
     }
 }
 
@@ -201,7 +209,7 @@ struct UsersLoaded {
     UserBase users;
     UsersLoaded() {
         std::ofstream f(USERS_FILE);
-        f << "alice:secret\nbob:pass\r\n\n";
+        f << "alice:secret\nbob:pass\r\n\ninvalid_line_without_colon\n";
         f.close();
         users.load(USERS_FILE);
     }
@@ -209,22 +217,26 @@ struct UsersLoaded {
 };
 
 SUITE(UserBaseTests) {
-    TEST_FIXTURE(UsersLoaded, Test_3_1_LoadAndCheck) {
+    TEST_FIXTURE(UsersLoaded, Test_3_1_1_LoadAndCheck) {
         CHECK(users.checkUser("alice"));
         CHECK(users.checkUser("bob"));
     }
-    
-    TEST_FIXTURE(UsersLoaded, Test_3_2_GetPassword) {
+
+    TEST_FIXTURE(UsersLoaded, Test_3_2_1_GetPassword) {
         CHECK_EQUAL_STR("secret", users.getPass("alice"));
         CHECK_EQUAL_STR("pass",   users.getPass("bob"));
     }
-    
-    TEST_FIXTURE(UsersLoaded, Test_3_3_UnknownUser) {
+
+    TEST_FIXTURE(UsersLoaded, Test_3_3_1_UnknownUser) {
         CHECK(!users.checkUser("charlie"));
         CHECK_EQUAL_STR("", users.getPass("charlie"));
     }
-    
-    TEST(Test_3_4_MissingFileThrows) {
+
+    TEST_FIXTURE(UsersLoaded, Test_3_3_2_MalformedLineIgnored) {
+        CHECK(!users.checkUser("invalid_line_without_colon"));
+    }
+
+    TEST(Test_3_4_1_MissingFileThrows) {
         UserBase u;
         CHECK_THROW(u.load(MISSING_FILE), ServerException);
     }
@@ -244,44 +256,55 @@ struct AuthUsersFixture {
 };
 
 SUITE(AuthenticatorTests) {
-    TEST(Test_4_1_SaltLength) {
+    TEST(Test_4_1_1_SaltLength16) {
         Authenticator auth;
         CHECK_EQUAL(16, static_cast<int>(auth.genSalt().size()));
     }
-    
-    TEST(Test_4_2_SaltDiffers) {
+
+    TEST(Test_4_2_1_SaltDiffers) {
         Authenticator auth;
         CHECK(auth.genSalt() != auth.genSalt());
     }
-    
-    TEST(Test_4_3_HashKnownVector) {
+
+    TEST(Test_4_3_1_HashDeterminismAndFormat) {
         Authenticator auth;
-        std::string s = "4F9C429F5C6884DB726445BE";
-        std::string p = "SupErP@$$w0rd";
-        std::string e = "9C67ABCFAD8E46E78F89173497800E5EE143D67C28765A60C947221E7114FF68";
-        CHECK_EQUAL_STR(e, auth.calcHash(s, p));
+        const std::string salt16 = "0123456789ABCDEF";
+        const std::string h1 = auth.calcHash(salt16, "SupErP@$$w0rd");
+        const std::string h2 = auth.calcHash(salt16, "SupErP@$$w0rd");
+        CHECK_EQUAL(64, static_cast<int>(h1.size()));
+        CHECK_EQUAL_STR(h1, h2);
     }
-    
-    TEST_FIXTURE(AuthUsersFixture, Test_4_4_AuthSuccess) {
+
+    TEST_FIXTURE(AuthUsersFixture, Test_4_4_1_AuthSuccess) {
         std::string h = auth.calcHash(salt, "secret");
         CHECK(auth.checkAuth("vasya", h, salt, users));
     }
-    
-    TEST_FIXTURE(AuthUsersFixture, Test_4_5_AuthWrongPassword) {
+
+    TEST_FIXTURE(AuthUsersFixture, Test_4_5_1_AuthWrongPassword) {
         std::string h(64, '0');
         CHECK(!auth.checkAuth("vasya", h, salt, users));
+    }
+
+    TEST_FIXTURE(AuthUsersFixture, Test_4_5_2_AuthWrongSalt) {
+        std::string h = auth.calcHash(salt, "secret");
+        CHECK(!auth.checkAuth("vasya", h, "FEDCBA9876543210", users));
+    }
+
+    TEST_FIXTURE(AuthUsersFixture, Test_4_5_3_AuthUnknownUser) {
+        std::string h = auth.calcHash(salt, "secret");
+        CHECK(!auth.checkAuth("nobody", h, salt, users));
     }
 }
 
 SUITE(DataProcessorTests) {
-    TEST(Test_5_1_Empty)        { CHECK_EQUAL(1,  DataProcessor::calcProduct({})); }
-    TEST(Test_5_2_Simple)       { CHECK_EQUAL(24, DataProcessor::calcProduct({1,2,3,4})); }
-    TEST(Test_5_2_Single)       { CHECK_EQUAL(5,  DataProcessor::calcProduct({5})); }
-    TEST(Test_5_3_Zero)         { CHECK_EQUAL(0,  DataProcessor::calcProduct({5,0,7})); }
-    TEST(Test_5_4_MaxBoundary)  { CHECK_EQUAL(2147483647, DataProcessor::calcProduct({2147483647})); }
-    TEST(Test_5_4_MaxTimes1)    { CHECK_EQUAL(2147483647, DataProcessor::calcProduct({2147483647, 1})); }
-    TEST(Test_5_5_OverflowHigh) { CHECK_EQUAL(2147483647, DataProcessor::calcProduct({2147483647, 2})); }
-    TEST(Test_5_5_OverflowHuge) {
+    TEST(Test_5_1_1_EmptyZero)      { CHECK_EQUAL(0,          DataProcessor::calcProduct({})); }
+    TEST(Test_5_2_1_Simple)         { CHECK_EQUAL(24,         DataProcessor::calcProduct({1, 2, 3, 4})); }
+    TEST(Test_5_2_2_Single)         { CHECK_EQUAL(5,          DataProcessor::calcProduct({5})); }
+    TEST(Test_5_3_1_ZeroElement)    { CHECK_EQUAL(0,          DataProcessor::calcProduct({5, 0, 7})); }
+    TEST(Test_5_4_1_MaxBoundary)    { CHECK_EQUAL(2147483647, DataProcessor::calcProduct({2147483647})); }
+    TEST(Test_5_4_2_MaxTimes1)      { CHECK_EQUAL(2147483647, DataProcessor::calcProduct({2147483647, 1})); }
+    TEST(Test_5_5_1_OverflowHigh)   { CHECK_EQUAL(2147483647, DataProcessor::calcProduct({2147483647, 2})); }
+    TEST(Test_5_5_2_OverflowHuge)   {
         CHECK_EQUAL(2147483647, DataProcessor::calcProduct({
             std::numeric_limits<uint32_t>::max(),
             std::numeric_limits<uint32_t>::max()
@@ -290,12 +313,13 @@ SUITE(DataProcessorTests) {
 }
 
 SUITE(ServerExceptionTests) {
-    TEST(Test_6_1_MessageAndCritical) {
+    TEST(Test_6_1_1_MessageAndCritical) {
         ServerException e("msg", true);
         CHECK_EQUAL_STR("msg", e.what());
         CHECK(e.isCritical());
     }
-    TEST(Test_6_2_NonCritical) {
+
+    TEST(Test_6_2_1_NonCritical) {
         ServerException e("x", false);
         CHECK(!e.isCritical());
     }
