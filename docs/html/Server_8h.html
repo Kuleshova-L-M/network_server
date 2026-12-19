@@ -1,0 +1,159 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Сетевой сервер vcalc_server: Файл Server.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Сетевой сервер vcalc_server<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Программная реализация сетевого сервера</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a>  </div>
+  <div class="headertitle"><div class="title">Файл Server.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Заголовочный файл сетевого сервера  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;netinet/in.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="ConfigHandler_8h_source.html">ConfigHandler.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Logger_8h_source.html">Logger.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="UserBase_8h_source.html">UserBase.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="Authenticator_8h_source.html">Authenticator.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="DataProcessor_8h_source.html">DataProcessor.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для Server.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="Server_8h__incl.png" border="0" usemap="#aServer_8h" alt=""/></div>
+<map name="aServer_8h" id="aServer_8h">
+<area shape="rect" title="Заголовочный файл сетевого сервера" alt="" coords="212,5,287,31"/>
+<area shape="rect" title=" " alt="" coords="5,79,101,104"/>
+<area shape="poly" title=" " alt="" coords="219,33,99,76,97,71,217,28"/>
+<area shape="rect" href="ConfigHandler_8h.html" title="Заголовочный файл модуля параметров командной строки и конфигурации" alt="" coords="516,79,641,104"/>
+<area shape="poly" title=" " alt="" coords="288,25,513,73,512,78,287,30"/>
+<area shape="rect" href="Logger_8h.html" title="Заголовочный файл модуля журнала работы" alt="" coords="75,152,152,177"/>
+<area shape="poly" title=" " alt="" coords="232,33,203,54,173,81,148,111,129,141,124,138,144,108,169,77,199,50,229,29"/>
+<area shape="rect" href="UserBase_8h.html" title="Заголовочный файл базы данных пользователей" alt="" coords="251,225,347,251"/>
+<area shape="poly" title=" " alt="" coords="245,32,231,64,227,84,228,104,238,135,252,164,283,213,279,216,247,167,233,137,223,104,222,83,226,63,240,30"/>
+<area shape="rect" href="Authenticator_8h.html" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="365,152,486,177"/>
+<area shape="poly" title=" " alt="" coords="288,28,334,47,378,77,402,107,418,138,413,140,397,109,374,81,331,52,286,33"/>
+<area shape="rect" href="DataProcessor_8h.html" title="Заголовочный файл обработчика данных и вычислений" alt="" coords="237,79,363,104"/>
+<area shape="poly" title=" " alt="" coords="260,29,286,66,282,69,256,33"/>
+<area shape="rect" title=" " alt="" coords="351,299,409,324"/>
+<area shape="poly" title=" " alt="" coords="587,104,597,138,598,159,592,178,576,202,557,223,513,257,465,282,423,300,421,295,463,278,510,253,553,219,572,199,587,176,592,158,592,139,582,105"/>
+<area shape="rect" title=" " alt="" coords="511,152,577,177"/>
+<area shape="poly" title=" " alt="" coords="575,106,558,141,553,138,571,103"/>
+<area shape="rect" title=" " alt="" coords="652,152,852,177"/>
+<area shape="poly" title=" " alt="" coords="608,102,712,144,710,149,606,106"/>
+<area shape="poly" title=" " alt="" coords="130,175,178,210,240,248,291,273,339,292,337,297,288,278,237,253,175,214,127,180"/>
+<area shape="rect" title=" " alt="" coords="77,225,150,251"/>
+<area shape="poly" title=" " alt="" coords="116,178,116,212,111,212,111,178"/>
+<area shape="poly" title=" " alt="" coords="313,249,358,288,355,292,310,253"/>
+<area shape="rect" title=" " alt="" coords="273,299,324,324"/>
+<area shape="poly" title=" " alt="" coords="301,251,301,285,296,285,296,251"/>
+<area shape="poly" title=" " alt="" coords="424,179,390,286,385,285,419,177"/>
+<area shape="poly" title=" " alt="" coords="406,180,333,221,330,216,404,175"/>
+<area shape="poly" title=" " alt="" coords="340,101,498,147,497,152,338,107"/>
+<area shape="poly" title=" " alt="" coords="271,107,157,149,156,145,269,102"/>
+<area shape="poly" title=" " alt="" coords="293,106,280,127,269,153,268,168,271,184,284,212,279,215,266,185,263,168,264,151,275,124,289,103"/>
+<area shape="poly" title=" " alt="" coords="321,102,394,143,392,147,319,106"/>
+<area shape="rect" title=" " alt="" coords="278,152,341,177"/>
+<area shape="poly" title=" " alt="" coords="304,104,309,138,303,139,299,105"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Граф файлов, в которые включается этот файл:</div>
+<div class="dyncontent">
+<div class="center"><img src="Server_8h__dep__incl.png" border="0" usemap="#aServer_8hdep" alt=""/></div>
+<map name="aServer_8hdep" id="aServer_8hdep">
+<area shape="rect" title="Заголовочный файл сетевого сервера" alt="" coords="9,5,84,31"/>
+<area shape="rect" href="main_8cpp.html" title="Точка входа программы сервера" alt="" coords="5,79,88,104"/>
+<area shape="poly" title=" " alt="" coords="49,44,49,79,44,79,44,44"/>
+</map>
+</div>
+</div>
+<p><a href="Server_8h_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classServer.html">Server</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Класс сетевого сервера  <a href="classServer.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Заголовочный файл сетевого сервера </p>
+<dl class="section author"><dt>Автор</dt><dd>Кулешова Л.М. (25ПИ1) </dd></dl>
+<dl class="section version"><dt>Версия</dt><dd>1.0 </dd></dl>
+<dl class="section date"><dt>Дата</dt><dd>20.11.2026 </dd></dl>
+<dl class="section copyright"><dt>Авторство</dt><dd>ПГУ </dd></dl>
+<dl class="section warning"><dt>Предупреждения</dt><dd>Учебный проект vcalc_server </dd></dl>
+</div></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

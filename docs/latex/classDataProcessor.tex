@@ -11,8 +11,7 @@
 
 
 
-Граф связей класса Data\+Processor\+:
-\nopagebreak
+Граф связей класса Data\+Processor\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -22,36 +21,93 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classDataProcessor_a27d99ed1b854f8be3f92b3aeef958824}\label{classDataProcessor_a27d99ed1b854f8be3f92b3aeef958824} 
-{\bfseries Data\+Processor} (\mbox{\hyperlink{classUserBase}{User\+Base}} \&u, \mbox{\hyperlink{classAuthenticator}{Authenticator}} \&a, \mbox{\hyperlink{classLogger}{Logger}} \&l)
-\item 
-\Hypertarget{classDataProcessor_a2244360372691078c7b375022524e9f8}\label{classDataProcessor_a2244360372691078c7b375022524e9f8} 
-void {\bfseries process} (int socket)
-\end{DoxyCompactItemize}
+\mbox{\hyperlink{classDataProcessor_a27d99ed1b854f8be3f92b3aeef958824}{Data\+Processor}} (\mbox{\hyperlink{classUserBase}{User\+Base}} \&u, \mbox{\hyperlink{classAuthenticator}{Authenticator}} \&a, \mbox{\hyperlink{classLogger}{Logger}} \&l)
+\begin{DoxyCompactList}\small\item\em Конструктор обработчика данных. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDataProcessor_a2244360372691078c7b375022524e9f8}{process}} (int socket)
+\begin{DoxyCompactList}\small\item\em Обрабатывает один клиентский TCP-\/сеанс. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Открытые статические члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classDataProcessor_addd24f32973ce98fbfdc93e36ef53a2b}\label{classDataProcessor_addd24f32973ce98fbfdc93e36ef53a2b} 
-static int32\+\_\+t {\bfseries calc\+Product} (const std\+::vector$<$ uint32\+\_\+t $>$ \&data)
-\end{DoxyCompactItemize}
+static int32\+\_\+t \mbox{\hyperlink{classDataProcessor_addd24f32973ce98fbfdc93e36ef53a2b}{calc\+Product}} (const std\+::vector$<$ uint32\+\_\+t $>$ \&data)
+\begin{DoxyCompactList}\small\item\em Вычисляет произведение элементов вектора с защитой от переполнения. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{classDataProcessor_a064bef5e0f275378ac660662b50077fd}\label{classDataProcessor_a064bef5e0f275378ac660662b50077fd} 
 \mbox{\hyperlink{classUserBase}{User\+Base}} \& {\bfseries users}
-\item 
+\begin{DoxyCompactList}\small\item\em Ссылка на базу пользователей \end{DoxyCompactList}\item 
 \Hypertarget{classDataProcessor_a1e5184c44b37731812a9014013ef7739}\label{classDataProcessor_a1e5184c44b37731812a9014013ef7739} 
 \mbox{\hyperlink{classAuthenticator}{Authenticator}} \& {\bfseries auth}
-\item 
+\begin{DoxyCompactList}\small\item\em Ссылка на модуль аутентификации \end{DoxyCompactList}\item 
 \Hypertarget{classDataProcessor_a6bb36dbd65d88d0941c378b6093eb3de}\label{classDataProcessor_a6bb36dbd65d88d0941c378b6093eb3de} 
 \mbox{\hyperlink{classLogger}{Logger}} \& {\bfseries logger}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Ссылка на журнал событий \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Подробное описание}
 Класс обработки данных и вычислений 
 
+Проводит аутентификацию клиента, принимает бинарные векторы uint32\+\_\+t и возвращает произведение с насыщением на 2147483647. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classDataProcessor_a27d99ed1b854f8be3f92b3aeef958824}\label{classDataProcessor_a27d99ed1b854f8be3f92b3aeef958824} 
+\index{DataProcessor@{DataProcessor}!DataProcessor@{DataProcessor}}
+\index{DataProcessor@{DataProcessor}!DataProcessor@{DataProcessor}}
+\doxysubsubsection{\texorpdfstring{DataProcessor()}{DataProcessor()}}
+{\footnotesize\ttfamily Data\+Processor\+::\+Data\+Processor (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUserBase}{User\+Base}} \&}]{u,  }\item[{\mbox{\hyperlink{classAuthenticator}{Authenticator}} \&}]{a,  }\item[{\mbox{\hyperlink{classLogger}{Logger}} \&}]{l }\end{DoxyParamCaption})}
+
+
+
+Конструктор обработчика данных. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em u} & База пользователей. \\
+\hline
+\mbox{\texttt{ in}}  & {\em a} & Модуль аутентификации. \\
+\hline
+\mbox{\texttt{ in}}  & {\em l} & Журнал событий. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classDataProcessor_addd24f32973ce98fbfdc93e36ef53a2b}\label{classDataProcessor_addd24f32973ce98fbfdc93e36ef53a2b} 
+\index{DataProcessor@{DataProcessor}!calcProduct@{calcProduct}}
+\index{calcProduct@{calcProduct}!DataProcessor@{DataProcessor}}
+\doxysubsubsection{\texorpdfstring{calcProduct()}{calcProduct()}}
+{\footnotesize\ttfamily int32\+\_\+t Data\+Processor\+::calc\+Product (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ uint32\+\_\+t $>$ \&}]{data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Вычисляет произведение элементов вектора с защитой от переполнения. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em data} & Вектор чисел uint32\+\_\+t. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Произведение или 2147483647 при превышении границы int32\+\_\+t. 
+\end{DoxyReturn}
+\Hypertarget{classDataProcessor_a2244360372691078c7b375022524e9f8}\label{classDataProcessor_a2244360372691078c7b375022524e9f8} 
+\index{DataProcessor@{DataProcessor}!process@{process}}
+\index{process@{process}!DataProcessor@{DataProcessor}}
+\doxysubsubsection{\texorpdfstring{process()}{process()}}
+{\footnotesize\ttfamily void Data\+Processor\+::process (\begin{DoxyParamCaption}\item[{int}]{socket }\end{DoxyParamCaption})}
+
+
+
+Обрабатывает один клиентский TCP-\/сеанс. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em socket} & Дескриптор клиентского сокета. \\
+\hline
+\end{DoxyParams}
+
+
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
-Data\+Processor.\+h\item 
+\mbox{\hyperlink{DataProcessor_8h}{Data\+Processor.\+h}}\item 
 Data\+Processor.\+cpp\end{DoxyCompactItemize}

@@ -78,32 +78,41 @@ $(document).ready(function() { init_codefold(0); });
   <div class="headertitle"><div class="title">DataProcessor.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;UserBase.h&quot;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;Authenticator.h&quot;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;Logger.h&quot;</span></div>
-<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="classDataProcessor.html">   10</a></span><span class="keyword">class </span><a class="code hl_class" href="classDataProcessor.html">DataProcessor</a> {</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <a class="code hl_class" href="classUserBase.html">UserBase</a>&amp; users;</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <a class="code hl_class" href="classAuthenticator.html">Authenticator</a>&amp; auth;</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <a class="code hl_class" href="classLogger.html">Logger</a>&amp; logger;</div>
+<a href="DataProcessor_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="UserBase_8h.html">UserBase.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="Authenticator_8h.html">Authenticator.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="Logger_8h.html">Logger.h</a>&quot;</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_class" href="classDataProcessor.html">DataProcessor</a>(<a class="code hl_class" href="classUserBase.html">UserBase</a>&amp; u, <a class="code hl_class" href="classAuthenticator.html">Authenticator</a>&amp; a, <a class="code hl_class" href="classLogger.html">Logger</a>&amp; l);</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    </div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="comment">//добавили static и сделали public</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">static</span> int32_t calcProduct(<span class="keyword">const</span> std::vector&lt;uint32_t&gt;&amp; data); </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordtype">void</span> process(<span class="keywordtype">int</span> socket);</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="};">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classDataProcessor.html">   21</a></span><span class="keyword">class </span><a class="code hl_class" href="classDataProcessor.html">DataProcessor</a> {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classDataProcessor.html#a064bef5e0f275378ac660662b50077fd">   23</a></span>    <a class="code hl_class" href="classUserBase.html">UserBase</a>&amp; <a class="code hl_variable" href="classDataProcessor.html#a064bef5e0f275378ac660662b50077fd">users</a>;      </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classDataProcessor.html#a1e5184c44b37731812a9014013ef7739">   24</a></span>    <a class="code hl_class" href="classAuthenticator.html">Authenticator</a>&amp; <a class="code hl_variable" href="classDataProcessor.html#a1e5184c44b37731812a9014013ef7739">auth</a>;  </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classDataProcessor.html#a6bb36dbd65d88d0941c378b6093eb3de">   25</a></span>    <a class="code hl_class" href="classLogger.html">Logger</a>&amp; <a class="code hl_variable" href="classDataProcessor.html#a6bb36dbd65d88d0941c378b6093eb3de">logger</a>;       </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_class" href="classDataProcessor.html">DataProcessor</a>(<a class="code hl_class" href="classUserBase.html">UserBase</a>&amp; u, <a class="code hl_class" href="classAuthenticator.html">Authenticator</a>&amp; a, <a class="code hl_class" href="classLogger.html">Logger</a>&amp; l);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">static</span> int32_t <a class="code hl_function" href="classDataProcessor.html#addd24f32973ce98fbfdc93e36ef53a2b">calcProduct</a>(<span class="keyword">const</span> std::vector&lt;uint32_t&gt;&amp; data);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classDataProcessor.html#a2244360372691078c7b375022524e9f8">process</a>(<span class="keywordtype">int</span> socket);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>};</div>
 </div>
-<div class="ttc" id="aclassAuthenticator_html"><div class="ttname"><a href="classAuthenticator.html">Authenticator</a></div><div class="ttdoc">Класс аутентификации клиентов</div><div class="ttdef"><b>Definition</b> Authenticator.h:7</div></div>
-<div class="ttc" id="aclassDataProcessor_html"><div class="ttname"><a href="classDataProcessor.html">DataProcessor</a></div><div class="ttdoc">Класс обработки данных и вычислений</div><div class="ttdef"><b>Definition</b> DataProcessor.h:10</div></div>
-<div class="ttc" id="aclassLogger_html"><div class="ttname"><a href="classLogger.html">Logger</a></div><div class="ttdoc">Класс журнала работы</div><div class="ttdef"><b>Definition</b> Logger.h:7</div></div>
-<div class="ttc" id="aclassUserBase_html"><div class="ttname"><a href="classUserBase.html">UserBase</a></div><div class="ttdoc">Класс базы данных пользователей</div><div class="ttdef"><b>Definition</b> UserBase.h:7</div></div>
+<div class="ttc" id="aAuthenticator_8h_html"><div class="ttname"><a href="Authenticator_8h.html">Authenticator.h</a></div><div class="ttdoc">Заголовочный файл модуля аутентификации клиентов</div></div>
+<div class="ttc" id="aLogger_8h_html"><div class="ttname"><a href="Logger_8h.html">Logger.h</a></div><div class="ttdoc">Заголовочный файл модуля журнала работы</div></div>
+<div class="ttc" id="aUserBase_8h_html"><div class="ttname"><a href="UserBase_8h.html">UserBase.h</a></div><div class="ttdoc">Заголовочный файл базы данных пользователей</div></div>
+<div class="ttc" id="aclassAuthenticator_html"><div class="ttname"><a href="classAuthenticator.html">Authenticator</a></div><div class="ttdoc">Класс аутентификации клиентов</div><div class="ttdef"><b>Definition</b> Authenticator.h:18</div></div>
+<div class="ttc" id="aclassDataProcessor_html"><div class="ttname"><a href="classDataProcessor.html">DataProcessor</a></div><div class="ttdoc">Класс обработки данных и вычислений</div><div class="ttdef"><b>Definition</b> DataProcessor.h:21</div></div>
+<div class="ttc" id="aclassDataProcessor_html_a064bef5e0f275378ac660662b50077fd"><div class="ttname"><a href="classDataProcessor.html#a064bef5e0f275378ac660662b50077fd">DataProcessor::users</a></div><div class="ttdeci">UserBase &amp; users</div><div class="ttdoc">Ссылка на базу пользователей</div><div class="ttdef"><b>Definition</b> DataProcessor.h:23</div></div>
+<div class="ttc" id="aclassDataProcessor_html_a1e5184c44b37731812a9014013ef7739"><div class="ttname"><a href="classDataProcessor.html#a1e5184c44b37731812a9014013ef7739">DataProcessor::auth</a></div><div class="ttdeci">Authenticator &amp; auth</div><div class="ttdoc">Ссылка на модуль аутентификации</div><div class="ttdef"><b>Definition</b> DataProcessor.h:24</div></div>
+<div class="ttc" id="aclassDataProcessor_html_a2244360372691078c7b375022524e9f8"><div class="ttname"><a href="classDataProcessor.html#a2244360372691078c7b375022524e9f8">DataProcessor::process</a></div><div class="ttdeci">void process(int socket)</div><div class="ttdoc">Обрабатывает один клиентский TCP-сеанс.</div><div class="ttdef"><b>Definition</b> DataProcessor.cpp:49</div></div>
+<div class="ttc" id="aclassDataProcessor_html_a6bb36dbd65d88d0941c378b6093eb3de"><div class="ttname"><a href="classDataProcessor.html#a6bb36dbd65d88d0941c378b6093eb3de">DataProcessor::logger</a></div><div class="ttdeci">Logger &amp; logger</div><div class="ttdoc">Ссылка на журнал событий</div><div class="ttdef"><b>Definition</b> DataProcessor.h:25</div></div>
+<div class="ttc" id="aclassDataProcessor_html_addd24f32973ce98fbfdc93e36ef53a2b"><div class="ttname"><a href="classDataProcessor.html#addd24f32973ce98fbfdc93e36ef53a2b">DataProcessor::calcProduct</a></div><div class="ttdeci">static int32_t calcProduct(const std::vector&lt; uint32_t &gt; &amp;data)</div><div class="ttdoc">Вычисляет произведение элементов вектора с защитой от переполнения.</div><div class="ttdef"><b>Definition</b> DataProcessor.cpp:11</div></div>
+<div class="ttc" id="aclassLogger_html"><div class="ttname"><a href="classLogger.html">Logger</a></div><div class="ttdoc">Класс журнала работы</div><div class="ttdef"><b>Definition</b> Logger.h:17</div></div>
+<div class="ttc" id="aclassUserBase_html"><div class="ttname"><a href="classUserBase.html">UserBase</a></div><div class="ttdoc">Класс базы данных пользователей</div><div class="ttdef"><b>Definition</b> UserBase.h:17</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

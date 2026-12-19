@@ -1,25 +1,32 @@
 \doxysection{Config\+Handler.\+h}
-\hypertarget{ConfigHandler_8h_source}{}\label{ConfigHandler_8h_source}
+\hypertarget{ConfigHandler_8h_source}{}\label{ConfigHandler_8h_source}\mbox{\hyperlink{ConfigHandler_8h}{См. документацию.}}
 \begin{DoxyCode}{0}
-\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
-\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <string>}}
-\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <cstdint>}}
-\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <boost/program\_options.hpp>}}
-\DoxyCodeLine{00005\ }
-\DoxyCodeLine{00006\ \textcolor{keyword}{namespace\ }po\ =\ boost::program\_options;}
-\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classConfigHandler}{ConfigHandler}}\ \{}
-\DoxyCodeLine{00011\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00012\ \ \ \ \ std::string\ configFile;}
-\DoxyCodeLine{00013\ \ \ \ \ std::string\ logFile;}
-\DoxyCodeLine{00014\ \ \ \ \ uint16\_t\ port;}
-\DoxyCodeLine{00015\ \ \ \ \ po::options\_description\ desc;}
-\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classConfigHandler}{ConfigHandler}}();}
-\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{bool}\ parse(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}*\ argv[]);}
-\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{void}\ printHelp()\ \textcolor{keyword}{const};}
-\DoxyCodeLine{00020\ \ \ \ \ std::string\ getConfigFile()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ configFile;\ \}}
-\DoxyCodeLine{00021\ \ \ \ \ std::string\ getLogFile()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ logFile;\ \}}
-\DoxyCodeLine{00022\ \ \ \ \ uint16\_t\ getPort()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ port;\ \}}
-\DoxyCodeLine{00023\ \};}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <boost/program\_options.hpp>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{namespace\ }po\ =\ boost::program\_options;}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classConfigHandler}{ConfigHandler}}\ \{}
+\DoxyCodeLine{00021\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00022\ \ \ \ \ std::string\ \mbox{\hyperlink{classConfigHandler_a0a423d65fba4e437da53ff3d29c9ba8a}{configFile}};\ }
+\DoxyCodeLine{00023\ \ \ \ \ std::string\ \mbox{\hyperlink{classConfigHandler_af27c1ecc5e9e4a72be00714b3fa692a3}{logFile}};\ \ \ \ }
+\DoxyCodeLine{00024\ \ \ \ \ uint16\_t\ \mbox{\hyperlink{classConfigHandler_aae8046f82d4c89fc485e90b972140e10}{port}};\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00025\ \ \ \ \ po::options\_description\ \mbox{\hyperlink{classConfigHandler_aa959036ec33867504fed13838129079f}{desc}};\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{classConfigHandler_a6982ea5727629d7f99f314e2884c5346}{ConfigHandler}}();}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classConfigHandler_aac7a2a2a66ba566dac0e5d4fa130de2f}{parse}}(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}*\ argv[]);}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classConfigHandler_ac78fb697604355ac6bd2b0cbf7f6615e}{printHelp}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00042\ \ \ \ \ std::string\ \mbox{\hyperlink{classConfigHandler_a6949a71eaa752e62d65101e81f5ef698}{getConfigFile}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classConfigHandler_a0a423d65fba4e437da53ff3d29c9ba8a}{configFile}};\ \}}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00045\ \ \ \ \ std::string\ \mbox{\hyperlink{classConfigHandler_a704b94c753c26e79a93dc8aaf8f42512}{getLogFile}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classConfigHandler_af27c1ecc5e9e4a72be00714b3fa692a3}{logFile}};\ \}}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00048\ \ \ \ \ uint16\_t\ \mbox{\hyperlink{classConfigHandler_a9c9ab088bcab2f715e95ec1c2e25940a}{getPort}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classConfigHandler_aae8046f82d4c89fc485e90b972140e10}{port}};\ \}}
+\DoxyCodeLine{00049\ \};}
 
 \end{DoxyCode}

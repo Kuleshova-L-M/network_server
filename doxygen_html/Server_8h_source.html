@@ -1,0 +1,131 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Сетевой сервер vcalc_server: Исходный файл Server.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Сетевой сервер vcalc_server<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Программная реализация сетевого сервера</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Server.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Server_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;netinet/in.h&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="ConfigHandler_8h.html">ConfigHandler.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="Logger_8h.html">Logger.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="UserBase_8h.html">UserBase.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="Authenticator_8h.html">Authenticator.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="DataProcessor_8h.html">DataProcessor.h</a>&quot;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="foldopen" id="foldopen00022" data-start="{" data-end="};">
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classServer.html">   22</a></span><span class="keyword">class </span><a class="code hl_class" href="classServer.html">Server</a> {</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classServer.html#a597fe0c56c29950a94d078d362fed51a">   24</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classServer.html#a597fe0c56c29950a94d078d362fed51a">server_socket</a>;    </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classServer.html#ac292d5c069932d3f3c4367b1a47841ab">   25</a></span>    uint16_t <a class="code hl_variable" href="classServer.html#ac292d5c069932d3f3c4367b1a47841ab">port</a>;        </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classServer.html#a1ae7804744f72c7b71ba30c7c729b7da">   26</a></span>    <a class="code hl_class" href="classConfigHandler.html">ConfigHandler</a> <a class="code hl_variable" href="classServer.html#a1ae7804744f72c7b71ba30c7c729b7da">config</a>; </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classServer.html#ab50b5b20130564ba7e9a12032070882f">   27</a></span>    <a class="code hl_class" href="classLogger.html">Logger</a> <a class="code hl_variable" href="classServer.html#ab50b5b20130564ba7e9a12032070882f">logger</a>;        </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classServer.html#a6f21faec3ff3bbbec2d2ee929c9ea523">   28</a></span>    <a class="code hl_class" href="classUserBase.html">UserBase</a> <a class="code hl_variable" href="classServer.html#a6f21faec3ff3bbbec2d2ee929c9ea523">users</a>;       </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classServer.html#a32733a516a0bcdd25eb12a5a7228c144">   29</a></span>    <a class="code hl_class" href="classAuthenticator.html">Authenticator</a> <a class="code hl_variable" href="classServer.html#a32733a516a0bcdd25eb12a5a7228c144">auth</a>;   </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classServer.html#ab5c792ce99047b4de3224a2c8d353b62">   30</a></span>    <a class="code hl_class" href="classDataProcessor.html">DataProcessor</a> <a class="code hl_variable" href="classServer.html#ab5c792ce99047b4de3224a2c8d353b62">calc</a>;   </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">explicit</span> <a class="code hl_class" href="classServer.html">Server</a>(<span class="keyword">const</span> <a class="code hl_class" href="classConfigHandler.html">ConfigHandler</a>&amp; cfg);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classServer.html#a7eac07d2582fa01c2671362efa955b31">start</a>();</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>};</div>
+</div>
+<div class="ttc" id="aAuthenticator_8h_html"><div class="ttname"><a href="Authenticator_8h.html">Authenticator.h</a></div><div class="ttdoc">Заголовочный файл модуля аутентификации клиентов</div></div>
+<div class="ttc" id="aConfigHandler_8h_html"><div class="ttname"><a href="ConfigHandler_8h.html">ConfigHandler.h</a></div><div class="ttdoc">Заголовочный файл модуля параметров командной строки и конфигурации</div></div>
+<div class="ttc" id="aDataProcessor_8h_html"><div class="ttname"><a href="DataProcessor_8h.html">DataProcessor.h</a></div><div class="ttdoc">Заголовочный файл обработчика данных и вычислений</div></div>
+<div class="ttc" id="aLogger_8h_html"><div class="ttname"><a href="Logger_8h.html">Logger.h</a></div><div class="ttdoc">Заголовочный файл модуля журнала работы</div></div>
+<div class="ttc" id="aUserBase_8h_html"><div class="ttname"><a href="UserBase_8h.html">UserBase.h</a></div><div class="ttdoc">Заголовочный файл базы данных пользователей</div></div>
+<div class="ttc" id="aclassAuthenticator_html"><div class="ttname"><a href="classAuthenticator.html">Authenticator</a></div><div class="ttdoc">Класс аутентификации клиентов</div><div class="ttdef"><b>Definition</b> Authenticator.h:18</div></div>
+<div class="ttc" id="aclassConfigHandler_html"><div class="ttname"><a href="classConfigHandler.html">ConfigHandler</a></div><div class="ttdoc">Класс обработки параметров командной строки и конфигурации</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:20</div></div>
+<div class="ttc" id="aclassDataProcessor_html"><div class="ttname"><a href="classDataProcessor.html">DataProcessor</a></div><div class="ttdoc">Класс обработки данных и вычислений</div><div class="ttdef"><b>Definition</b> DataProcessor.h:21</div></div>
+<div class="ttc" id="aclassLogger_html"><div class="ttname"><a href="classLogger.html">Logger</a></div><div class="ttdoc">Класс журнала работы</div><div class="ttdef"><b>Definition</b> Logger.h:17</div></div>
+<div class="ttc" id="aclassServer_html"><div class="ttname"><a href="classServer.html">Server</a></div><div class="ttdoc">Класс сетевого сервера</div><div class="ttdef"><b>Definition</b> Server.h:22</div></div>
+<div class="ttc" id="aclassServer_html_a1ae7804744f72c7b71ba30c7c729b7da"><div class="ttname"><a href="classServer.html#a1ae7804744f72c7b71ba30c7c729b7da">Server::config</a></div><div class="ttdeci">ConfigHandler config</div><div class="ttdoc">Конфигурация сервера</div><div class="ttdef"><b>Definition</b> Server.h:26</div></div>
+<div class="ttc" id="aclassServer_html_a32733a516a0bcdd25eb12a5a7228c144"><div class="ttname"><a href="classServer.html#a32733a516a0bcdd25eb12a5a7228c144">Server::auth</a></div><div class="ttdeci">Authenticator auth</div><div class="ttdoc">Модуль аутентификации</div><div class="ttdef"><b>Definition</b> Server.h:29</div></div>
+<div class="ttc" id="aclassServer_html_a597fe0c56c29950a94d078d362fed51a"><div class="ttname"><a href="classServer.html#a597fe0c56c29950a94d078d362fed51a">Server::server_socket</a></div><div class="ttdeci">int server_socket</div><div class="ttdoc">Дескриптор слушающего сокета</div><div class="ttdef"><b>Definition</b> Server.h:24</div></div>
+<div class="ttc" id="aclassServer_html_a6f21faec3ff3bbbec2d2ee929c9ea523"><div class="ttname"><a href="classServer.html#a6f21faec3ff3bbbec2d2ee929c9ea523">Server::users</a></div><div class="ttdeci">UserBase users</div><div class="ttdoc">База пользователей</div><div class="ttdef"><b>Definition</b> Server.h:28</div></div>
+<div class="ttc" id="aclassServer_html_a7eac07d2582fa01c2671362efa955b31"><div class="ttname"><a href="classServer.html#a7eac07d2582fa01c2671362efa955b31">Server::start</a></div><div class="ttdeci">void start()</div><div class="ttdoc">Загружает базу пользователей и запускает цикл приёма соединений.</div><div class="ttdef"><b>Definition</b> Server.cpp:10</div></div>
+<div class="ttc" id="aclassServer_html_ab50b5b20130564ba7e9a12032070882f"><div class="ttname"><a href="classServer.html#ab50b5b20130564ba7e9a12032070882f">Server::logger</a></div><div class="ttdeci">Logger logger</div><div class="ttdoc">Журнал событий</div><div class="ttdef"><b>Definition</b> Server.h:27</div></div>
+<div class="ttc" id="aclassServer_html_ab5c792ce99047b4de3224a2c8d353b62"><div class="ttname"><a href="classServer.html#ab5c792ce99047b4de3224a2c8d353b62">Server::calc</a></div><div class="ttdeci">DataProcessor calc</div><div class="ttdoc">Обработчик клиентских сеансов</div><div class="ttdef"><b>Definition</b> Server.h:30</div></div>
+<div class="ttc" id="aclassServer_html_ac292d5c069932d3f3c4367b1a47841ab"><div class="ttname"><a href="classServer.html#ac292d5c069932d3f3c4367b1a47841ab">Server::port</a></div><div class="ttdeci">uint16_t port</div><div class="ttdoc">Порт сервера</div><div class="ttdef"><b>Definition</b> Server.h:25</div></div>
+<div class="ttc" id="aclassUserBase_html"><div class="ttname"><a href="classUserBase.html">UserBase</a></div><div class="ttdoc">Класс базы данных пользователей</div><div class="ttdef"><b>Definition</b> UserBase.h:17</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

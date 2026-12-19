@@ -11,8 +11,7 @@
 
 
 
-Граф связей класса Server\+:
-\nopagebreak
+Граф связей класса Server\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -22,42 +21,61 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classServer_a5f837f01625209ab53876b2a5fa14577}\label{classServer_a5f837f01625209ab53876b2a5fa14577} 
-{\bfseries Server} (const \mbox{\hyperlink{classConfigHandler}{Config\+Handler}} \&cfg)
-\item 
+\mbox{\hyperlink{classServer_a5f837f01625209ab53876b2a5fa14577}{Server}} (const \mbox{\hyperlink{classConfigHandler}{Config\+Handler}} \&cfg)
+\begin{DoxyCompactList}\small\item\em Конструктор сервера. \end{DoxyCompactList}\item 
 \Hypertarget{classServer_a7eac07d2582fa01c2671362efa955b31}\label{classServer_a7eac07d2582fa01c2671362efa955b31} 
 void {\bfseries start} ()
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Загружает базу пользователей и запускает цикл приёма соединений. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{classServer_a597fe0c56c29950a94d078d362fed51a}\label{classServer_a597fe0c56c29950a94d078d362fed51a} 
 int {\bfseries server\+\_\+socket}
-\item 
+\begin{DoxyCompactList}\small\item\em Дескриптор слушающего сокета \end{DoxyCompactList}\item 
 \Hypertarget{classServer_ac292d5c069932d3f3c4367b1a47841ab}\label{classServer_ac292d5c069932d3f3c4367b1a47841ab} 
 uint16\+\_\+t {\bfseries port}
-\item 
+\begin{DoxyCompactList}\small\item\em Порт сервера \end{DoxyCompactList}\item 
 \Hypertarget{classServer_a1ae7804744f72c7b71ba30c7c729b7da}\label{classServer_a1ae7804744f72c7b71ba30c7c729b7da} 
 \mbox{\hyperlink{classConfigHandler}{Config\+Handler}} {\bfseries config}
-\item 
+\begin{DoxyCompactList}\small\item\em Конфигурация сервера \end{DoxyCompactList}\item 
 \Hypertarget{classServer_ab50b5b20130564ba7e9a12032070882f}\label{classServer_ab50b5b20130564ba7e9a12032070882f} 
 \mbox{\hyperlink{classLogger}{Logger}} {\bfseries logger}
-\item 
+\begin{DoxyCompactList}\small\item\em Журнал событий \end{DoxyCompactList}\item 
 \Hypertarget{classServer_a6f21faec3ff3bbbec2d2ee929c9ea523}\label{classServer_a6f21faec3ff3bbbec2d2ee929c9ea523} 
 \mbox{\hyperlink{classUserBase}{User\+Base}} {\bfseries users}
-\item 
+\begin{DoxyCompactList}\small\item\em База пользователей \end{DoxyCompactList}\item 
 \Hypertarget{classServer_a32733a516a0bcdd25eb12a5a7228c144}\label{classServer_a32733a516a0bcdd25eb12a5a7228c144} 
 \mbox{\hyperlink{classAuthenticator}{Authenticator}} {\bfseries auth}
-\item 
+\begin{DoxyCompactList}\small\item\em Модуль аутентификации \end{DoxyCompactList}\item 
 \Hypertarget{classServer_ab5c792ce99047b4de3224a2c8d353b62}\label{classServer_ab5c792ce99047b4de3224a2c8d353b62} 
 \mbox{\hyperlink{classDataProcessor}{Data\+Processor}} {\bfseries calc}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Обработчик клиентских сеансов \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Подробное описание}
 Класс сетевого сервера 
 
+Создаёт TCP-\/сокет, включает SO\+\_\+\+REUSEADDR, запускает bind/listen и обрабатывает подключения в цикле accept. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classServer_a5f837f01625209ab53876b2a5fa14577}\label{classServer_a5f837f01625209ab53876b2a5fa14577} 
+\index{Server@{Server}!Server@{Server}}
+\index{Server@{Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{Server()}{Server()}}
+{\footnotesize\ttfamily Server\+::\+Server (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classConfigHandler}{Config\+Handler}} \&}]{cfg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор сервера. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em cfg} & Объект конфигурации. \\
+\hline
+\end{DoxyParams}
+
+
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
-Server.\+h\item 
+\mbox{\hyperlink{Server_8h}{Server.\+h}}\item 
 Server.\+cpp\end{DoxyCompactItemize}

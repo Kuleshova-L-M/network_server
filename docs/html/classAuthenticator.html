@@ -84,19 +84,132 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
-<tr class="memitem:ac0dde0a24f7709f7f5c89a630ba8fdf0" id="r_ac0dde0a24f7709f7f5c89a630ba8fdf0"><td class="memItemLeft" align="right" valign="top"><a id="ac0dde0a24f7709f7f5c89a630ba8fdf0" name="ac0dde0a24f7709f7f5c89a630ba8fdf0"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><b>genSalt</b> () const</td></tr>
+<tr class="memitem:ac0dde0a24f7709f7f5c89a630ba8fdf0" id="r_ac0dde0a24f7709f7f5c89a630ba8fdf0"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAuthenticator.html#ac0dde0a24f7709f7f5c89a630ba8fdf0">genSalt</a> () const</td></tr>
+<tr class="memdesc:ac0dde0a24f7709f7f5c89a630ba8fdf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Генерирует случайную соль для сеанса.  <br /></td></tr>
 <tr class="separator:ac0dde0a24f7709f7f5c89a630ba8fdf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa6a3b9fda563ebea5a490eb21da068c" id="r_aaa6a3b9fda563ebea5a490eb21da068c"><td class="memItemLeft" align="right" valign="top"><a id="aaa6a3b9fda563ebea5a490eb21da068c" name="aaa6a3b9fda563ebea5a490eb21da068c"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><b>calcHash</b> (const std::string &amp;salt, const std::string &amp;pass) const</td></tr>
+<tr class="memitem:aaa6a3b9fda563ebea5a490eb21da068c" id="r_aaa6a3b9fda563ebea5a490eb21da068c"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAuthenticator.html#aaa6a3b9fda563ebea5a490eb21da068c">calcHash</a> (const std::string &amp;salt, const std::string &amp;pass) const</td></tr>
+<tr class="memdesc:aaa6a3b9fda563ebea5a490eb21da068c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет хэш SHA-256(salt + pass) в верхнем hex-регистре.  <br /></td></tr>
 <tr class="separator:aaa6a3b9fda563ebea5a490eb21da068c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa821b28832814822b4a0a648b358677e" id="r_aa821b28832814822b4a0a648b358677e"><td class="memItemLeft" align="right" valign="top"><a id="aa821b28832814822b4a0a648b358677e" name="aa821b28832814822b4a0a648b358677e"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>checkAuth</b> (const std::string &amp;login, const std::string &amp;clientHash, const std::string &amp;salt, const <a class="el" href="classUserBase.html">UserBase</a> &amp;users) const</td></tr>
+<tr class="memitem:aa821b28832814822b4a0a648b358677e" id="r_aa821b28832814822b4a0a648b358677e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAuthenticator.html#aa821b28832814822b4a0a648b358677e">checkAuth</a> (const std::string &amp;login, const std::string &amp;clientHash, const std::string &amp;salt, const <a class="el" href="classUserBase.html">UserBase</a> &amp;users) const</td></tr>
+<tr class="memdesc:aa821b28832814822b4a0a648b358677e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет подлинность клиента по базе пользователей.  <br /></td></tr>
 <tr class="separator:aa821b28832814822b4a0a648b358677e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Класс аутентификации клиентов </p>
-</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<p>Генерирует случайную соль (16 hex-символов), вычисляет SHA-256 от конкатенации соли и пароля в верхнем регистре и проверяет учётные данные. </p>
+</div><h2 class="groupheader">Методы</h2>
+<a id="aaa6a3b9fda563ebea5a490eb21da068c" name="aaa6a3b9fda563ebea5a490eb21da068c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa6a3b9fda563ebea5a490eb21da068c">&#9670;&#160;</a></span>calcHash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Authenticator::calcHash </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>salt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>pass</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычисляет хэш SHA-256(salt + pass) в верхнем hex-регистре. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">salt</td><td>Соль сеанса. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">pass</td><td>Пароль пользователя. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Шестнадцатеричный дайджест длиной 64 символа. </dd></dl>
+
+</div>
+</div>
+<a id="aa821b28832814822b4a0a648b358677e" name="aa821b28832814822b4a0a648b358677e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa821b28832814822b4a0a648b358677e">&#9670;&#160;</a></span>checkAuth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Authenticator::checkAuth </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>login</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>clientHash</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>salt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classUserBase.html">UserBase</a> &amp;&#160;</td>
+          <td class="paramname"><em>users</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет подлинность клиента по базе пользователей. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">login</td><td>Логин клиента. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">clientHash</td><td>Хэш, присланный клиентом. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">salt</td><td>Соль, выданная сервером. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">users</td><td>Загруженная база пользователей. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если пользователь существует и хэши совпадают, иначе false. </dd></dl>
+
+</div>
+</div>
+<a id="ac0dde0a24f7709f7f5c89a630ba8fdf0" name="ac0dde0a24f7709f7f5c89a630ba8fdf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0dde0a24f7709f7f5c89a630ba8fdf0">&#9670;&#160;</a></span>genSalt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Authenticator::genSalt </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Генерирует случайную соль для сеанса. </p>
+<p>Генерирует 64-битную соль через CryptoPP::AutoSeededRandomPool.</p>
+<dl class="section return"><dt>Возвращает</dt><dd>Строка из 16 шестнадцатеричных символов в верхнем регистре. </dd></dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
 <li><a class="el" href="Authenticator_8h_source.html">Authenticator.h</a></li>
 <li><b>Authenticator.cpp</b></li>
 </ul>

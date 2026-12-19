@@ -6,7 +6,7 @@
 #include <sstream>
 #include <iomanip>
 #include <iostream>
-
+/** @brief Генерирует 64-битную соль через CryptoPP::AutoSeededRandomPool. */
 std::string Authenticator::genSalt() const {
     CryptoPP::AutoSeededRandomPool prng;
     uint64_t salt_val = 0;

@@ -12,27 +12,80 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classUserBase_aa764231393792d501bd03b61345e60b3}\label{classUserBase_aa764231393792d501bd03b61345e60b3} 
-void {\bfseries load} (const std\+::string \&file)
-\item 
-\Hypertarget{classUserBase_adc035f90426e5f425e5a570f0b140ece}\label{classUserBase_adc035f90426e5f425e5a570f0b140ece} 
-bool {\bfseries check\+User} (const std\+::string \&login) const
-\item 
-\Hypertarget{classUserBase_ad06c6c29377bbfe595d6661e3be2dd39}\label{classUserBase_ad06c6c29377bbfe595d6661e3be2dd39} 
-std\+::string {\bfseries get\+Pass} (const std\+::string \&login) const
-\end{DoxyCompactItemize}
+void \mbox{\hyperlink{classUserBase_aa764231393792d501bd03b61345e60b3}{load}} (const std\+::string \&file)
+\begin{DoxyCompactList}\small\item\em Загружает пользователей из файла. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUserBase_adc035f90426e5f425e5a570f0b140ece}{check\+User}} (const std\+::string \&login) const
+\begin{DoxyCompactList}\small\item\em Проверяет наличие пользователя в базе. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classUserBase_ad06c6c29377bbfe595d6661e3be2dd39}{get\+Pass}} (const std\+::string \&login) const
+\begin{DoxyCompactList}\small\item\em Возвращает пароль пользователя. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{classUserBase_ad42979903c24cc8dadb6cdd57253e6bd}\label{classUserBase_ad42979903c24cc8dadb6cdd57253e6bd} 
 std\+::map$<$ std\+::string, std\+::string $>$ {\bfseries users}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Таблица логин -\/\texorpdfstring{$>$}{>} пароль \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Подробное описание}
 Класс базы данных пользователей 
 
+Загружает пары логин\+:пароль из файла и предоставляет поиск учётных записей. 
+
+\doxysubsection{Методы}
+\Hypertarget{classUserBase_adc035f90426e5f425e5a570f0b140ece}\label{classUserBase_adc035f90426e5f425e5a570f0b140ece} 
+\index{UserBase@{UserBase}!checkUser@{checkUser}}
+\index{checkUser@{checkUser}!UserBase@{UserBase}}
+\doxysubsubsection{\texorpdfstring{checkUser()}{checkUser()}}
+{\footnotesize\ttfamily bool User\+Base\+::check\+User (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login }\end{DoxyParamCaption}) const}
+
+
+
+Проверяет наличие пользователя в базе. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em login} & Логин пользователя. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если логин найден. 
+\end{DoxyReturn}
+\Hypertarget{classUserBase_ad06c6c29377bbfe595d6661e3be2dd39}\label{classUserBase_ad06c6c29377bbfe595d6661e3be2dd39} 
+\index{UserBase@{UserBase}!getPass@{getPass}}
+\index{getPass@{getPass}!UserBase@{UserBase}}
+\doxysubsubsection{\texorpdfstring{getPass()}{getPass()}}
+{\footnotesize\ttfamily std\+::string User\+Base\+::get\+Pass (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает пароль пользователя. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em login} & Логин пользователя. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Пароль или пустую строку, если пользователь не найден. 
+\end{DoxyReturn}
+\Hypertarget{classUserBase_aa764231393792d501bd03b61345e60b3}\label{classUserBase_aa764231393792d501bd03b61345e60b3} 
+\index{UserBase@{UserBase}!load@{load}}
+\index{load@{load}!UserBase@{UserBase}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily void User\+Base\+::load (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file }\end{DoxyParamCaption})}
+
+
+
+Загружает пользователей из файла. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em file} & Путь к файлу конфигурации. \\
+\hline
+\end{DoxyParams}
+
+
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
-User\+Base.\+h\item 
+\mbox{\hyperlink{UserBase_8h}{User\+Base.\+h}}\item 
 User\+Base.\+cpp\end{DoxyCompactItemize}

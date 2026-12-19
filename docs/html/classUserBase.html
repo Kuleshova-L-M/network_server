@@ -85,25 +85,108 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
-<tr class="memitem:aa764231393792d501bd03b61345e60b3" id="r_aa764231393792d501bd03b61345e60b3"><td class="memItemLeft" align="right" valign="top"><a id="aa764231393792d501bd03b61345e60b3" name="aa764231393792d501bd03b61345e60b3"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>load</b> (const std::string &amp;file)</td></tr>
+<tr class="memitem:aa764231393792d501bd03b61345e60b3" id="r_aa764231393792d501bd03b61345e60b3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserBase.html#aa764231393792d501bd03b61345e60b3">load</a> (const std::string &amp;file)</td></tr>
+<tr class="memdesc:aa764231393792d501bd03b61345e60b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает пользователей из файла.  <br /></td></tr>
 <tr class="separator:aa764231393792d501bd03b61345e60b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adc035f90426e5f425e5a570f0b140ece" id="r_adc035f90426e5f425e5a570f0b140ece"><td class="memItemLeft" align="right" valign="top"><a id="adc035f90426e5f425e5a570f0b140ece" name="adc035f90426e5f425e5a570f0b140ece"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>checkUser</b> (const std::string &amp;login) const</td></tr>
+<tr class="memitem:adc035f90426e5f425e5a570f0b140ece" id="r_adc035f90426e5f425e5a570f0b140ece"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserBase.html#adc035f90426e5f425e5a570f0b140ece">checkUser</a> (const std::string &amp;login) const</td></tr>
+<tr class="memdesc:adc035f90426e5f425e5a570f0b140ece"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет наличие пользователя в базе.  <br /></td></tr>
 <tr class="separator:adc035f90426e5f425e5a570f0b140ece"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad06c6c29377bbfe595d6661e3be2dd39" id="r_ad06c6c29377bbfe595d6661e3be2dd39"><td class="memItemLeft" align="right" valign="top"><a id="ad06c6c29377bbfe595d6661e3be2dd39" name="ad06c6c29377bbfe595d6661e3be2dd39"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><b>getPass</b> (const std::string &amp;login) const</td></tr>
+<tr class="memitem:ad06c6c29377bbfe595d6661e3be2dd39" id="r_ad06c6c29377bbfe595d6661e3be2dd39"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserBase.html#ad06c6c29377bbfe595d6661e3be2dd39">getPass</a> (const std::string &amp;login) const</td></tr>
+<tr class="memdesc:ad06c6c29377bbfe595d6661e3be2dd39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает пароль пользователя.  <br /></td></tr>
 <tr class="separator:ad06c6c29377bbfe595d6661e3be2dd39"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
 <tr class="memitem:ad42979903c24cc8dadb6cdd57253e6bd" id="r_ad42979903c24cc8dadb6cdd57253e6bd"><td class="memItemLeft" align="right" valign="top"><a id="ad42979903c24cc8dadb6cdd57253e6bd" name="ad42979903c24cc8dadb6cdd57253e6bd"></a>
 std::map&lt; std::string, std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>users</b></td></tr>
+<tr class="memdesc:ad42979903c24cc8dadb6cdd57253e6bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Таблица логин -&gt; пароль <br /></td></tr>
 <tr class="separator:ad42979903c24cc8dadb6cdd57253e6bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Класс базы данных пользователей </p>
-</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<p>Загружает пары логин:пароль из файла и предоставляет поиск учётных записей. </p>
+</div><h2 class="groupheader">Методы</h2>
+<a id="adc035f90426e5f425e5a570f0b140ece" name="adc035f90426e5f425e5a570f0b140ece"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc035f90426e5f425e5a570f0b140ece">&#9670;&#160;</a></span>checkUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UserBase::checkUser </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>login</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет наличие пользователя в базе. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">login</td><td>Логин пользователя. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если логин найден. </dd></dl>
+
+</div>
+</div>
+<a id="ad06c6c29377bbfe595d6661e3be2dd39" name="ad06c6c29377bbfe595d6661e3be2dd39"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad06c6c29377bbfe595d6661e3be2dd39">&#9670;&#160;</a></span>getPass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string UserBase::getPass </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>login</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает пароль пользователя. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">login</td><td>Логин пользователя. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Пароль или пустую строку, если пользователь не найден. </dd></dl>
+
+</div>
+</div>
+<a id="aa764231393792d501bd03b61345e60b3" name="aa764231393792d501bd03b61345e60b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa764231393792d501bd03b61345e60b3">&#9670;&#160;</a></span>load()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UserBase::load </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>file</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Загружает пользователей из файла. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">file</td><td>Путь к файлу конфигурации. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
 <li><a class="el" href="UserBase_8h_source.html">UserBase.h</a></li>
 <li><b>UserBase.cpp</b></li>
 </ul>

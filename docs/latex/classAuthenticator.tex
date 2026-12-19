@@ -12,21 +12,82 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classAuthenticator_ac0dde0a24f7709f7f5c89a630ba8fdf0}\label{classAuthenticator_ac0dde0a24f7709f7f5c89a630ba8fdf0} 
-std\+::string {\bfseries gen\+Salt} () const
-\item 
-\Hypertarget{classAuthenticator_aaa6a3b9fda563ebea5a490eb21da068c}\label{classAuthenticator_aaa6a3b9fda563ebea5a490eb21da068c} 
-std\+::string {\bfseries calc\+Hash} (const std\+::string \&salt, const std\+::string \&pass) const
-\item 
-\Hypertarget{classAuthenticator_aa821b28832814822b4a0a648b358677e}\label{classAuthenticator_aa821b28832814822b4a0a648b358677e} 
-bool {\bfseries check\+Auth} (const std\+::string \&login, const std\+::string \&client\+Hash, const std\+::string \&salt, const \mbox{\hyperlink{classUserBase}{User\+Base}} \&users) const
-\end{DoxyCompactItemize}
+std\+::string \mbox{\hyperlink{classAuthenticator_ac0dde0a24f7709f7f5c89a630ba8fdf0}{gen\+Salt}} () const
+\begin{DoxyCompactList}\small\item\em Генерирует случайную соль для сеанса. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_aaa6a3b9fda563ebea5a490eb21da068c}{calc\+Hash}} (const std\+::string \&salt, const std\+::string \&pass) const
+\begin{DoxyCompactList}\small\item\em Вычисляет хэш SHA-\/256(salt + pass) в верхнем hex-\/регистре. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classAuthenticator_aa821b28832814822b4a0a648b358677e}{check\+Auth}} (const std\+::string \&login, const std\+::string \&client\+Hash, const std\+::string \&salt, const \mbox{\hyperlink{classUserBase}{User\+Base}} \&users) const
+\begin{DoxyCompactList}\small\item\em Проверяет подлинность клиента по базе пользователей. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Подробное описание}
 Класс аутентификации клиентов 
 
+Генерирует случайную соль (16 hex-\/символов), вычисляет SHA-\/256 от конкатенации соли и пароля в верхнем регистре и проверяет учётные данные. 
+
+\doxysubsection{Методы}
+\Hypertarget{classAuthenticator_aaa6a3b9fda563ebea5a490eb21da068c}\label{classAuthenticator_aaa6a3b9fda563ebea5a490eb21da068c} 
+\index{Authenticator@{Authenticator}!calcHash@{calcHash}}
+\index{calcHash@{calcHash}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{calcHash()}{calcHash()}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::calc\+Hash (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{salt,  }\item[{const std\+::string \&}]{pass }\end{DoxyParamCaption}) const}
+
+
+
+Вычисляет хэш SHA-\/256(salt + pass) в верхнем hex-\/регистре. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em salt} & Соль сеанса. \\
+\hline
+\mbox{\texttt{ in}}  & {\em pass} & Пароль пользователя. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Шестнадцатеричный дайджест длиной 64 символа. 
+\end{DoxyReturn}
+\Hypertarget{classAuthenticator_aa821b28832814822b4a0a648b358677e}\label{classAuthenticator_aa821b28832814822b4a0a648b358677e} 
+\index{Authenticator@{Authenticator}!checkAuth@{checkAuth}}
+\index{checkAuth@{checkAuth}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{checkAuth()}{checkAuth()}}
+{\footnotesize\ttfamily bool Authenticator\+::check\+Auth (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login,  }\item[{const std\+::string \&}]{client\+Hash,  }\item[{const std\+::string \&}]{salt,  }\item[{const \mbox{\hyperlink{classUserBase}{User\+Base}} \&}]{users }\end{DoxyParamCaption}) const}
+
+
+
+Проверяет подлинность клиента по базе пользователей. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em login} & Логин клиента. \\
+\hline
+\mbox{\texttt{ in}}  & {\em client\+Hash} & Хэш, присланный клиентом. \\
+\hline
+\mbox{\texttt{ in}}  & {\em salt} & Соль, выданная сервером. \\
+\hline
+\mbox{\texttt{ in}}  & {\em users} & Загруженная база пользователей. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если пользователь существует и хэши совпадают, иначе false. 
+\end{DoxyReturn}
+\Hypertarget{classAuthenticator_ac0dde0a24f7709f7f5c89a630ba8fdf0}\label{classAuthenticator_ac0dde0a24f7709f7f5c89a630ba8fdf0} 
+\index{Authenticator@{Authenticator}!genSalt@{genSalt}}
+\index{genSalt@{genSalt}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{genSalt()}{genSalt()}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::gen\+Salt (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Генерирует случайную соль для сеанса. 
+
+Генерирует 64-\/битную соль через Crypto\+PP\+::\+Auto\+Seeded\+Random\+Pool.
+
+\begin{DoxyReturn}{Возвращает}
+Строка из 16 шестнадцатеричных символов в верхнем регистре. 
+\end{DoxyReturn}
+
+
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
-Authenticator.\+h\item 
+\mbox{\hyperlink{Authenticator_8h}{Authenticator.\+h}}\item 
 Authenticator.\+cpp\end{DoxyCompactItemize}

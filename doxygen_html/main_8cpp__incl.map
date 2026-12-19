@@ -1,0 +1,40 @@
+<map id="main.cpp" name="main.cpp">
+<area shape="rect" id="Node000001" title="Точка входа программы сервера" alt="" coords="233,5,316,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="157,79,237,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="264,33,222,71,218,67,260,29"/>
+<area shape="rect" id="Node000003" href="$ConfigHandler_8h.html" title="Заголовочный файл модуля параметров командной строки и конфигурации" alt="" coords="157,152,282,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="274,32,252,105,235,141,230,139,247,103,269,30"/>
+<area shape="rect" id="Node000007" href="$Server_8h.html" title="Заголовочный файл сетевого сервера" alt="" coords="368,79,442,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="297,28,373,70,371,74,294,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="432,372,490,397"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="157,173,98,181,44,195,24,206,12,218,9,232,17,249,43,272,85,294,138,313,197,330,319,357,418,374,417,380,318,363,196,335,136,318,83,298,40,277,12,252,3,232,7,215,21,201,42,190,97,175,157,167"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="250,225,317,251"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="232,176,266,213,262,217,228,179"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="26,225,226,251"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="206,179,154,219,151,215,203,175"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="376,107,264,149,262,145,374,102"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="357,152,453,177"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="408,104,408,138,402,138,402,104"/>
+<area shape="rect" id="Node000009" href="$Logger_8h.html" title="Заголовочный файл модуля журнала работы" alt="" coords="341,225,418,251"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="389,106,366,126,348,153,345,168,348,184,363,213,358,216,342,186,339,168,343,151,362,123,385,102"/>
+<area shape="rect" id="Node000011" href="$UserBase_8h.html" title="Заголовочный файл базы данных пользователей" alt="" coords="586,299,682,324"/>
+<area shape="poly" id="edge12_Node000007_Node000011" title=" " alt="" coords="443,91,510,99,550,107,591,119,631,136,667,159,697,188,718,225,720,246,710,265,693,281,674,294,671,290,690,277,706,262,715,245,713,226,692,191,663,163,628,141,589,124,549,112,510,104,442,96"/>
+<area shape="rect" id="Node000013" href="$Authenticator_8h.html" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="582,225,703,251"/>
+<area shape="poly" id="edge15_Node000007_Node000013" title=" " alt="" coords="443,90,484,94,531,103,578,121,600,134,619,150,630,164,637,180,644,211,639,212,632,181,625,167,615,154,596,138,575,126,529,108,483,99,442,95"/>
+<area shape="rect" id="Node000014" href="$DataProcessor_8h.html" title="Заголовочный файл обработчика данных и вычислений" alt="" coords="478,152,604,177"/>
+<area shape="poly" id="edge18_Node000007_Node000014" title=" " alt="" coords="428,102,508,143,506,148,426,106"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="384,250,392,284,407,323,422,343,439,361,435,364,418,346,403,325,387,286,379,252"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="418,299,491,324"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="394,249,434,287,431,291,390,253"/>
+<area shape="poly" id="edge13_Node000011_Node000004" title=" " alt="" coords="608,326,503,369,501,364,606,322"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="609,372,660,397"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="637,324,637,358,632,358,632,324"/>
+<area shape="poly" id="edge16_Node000013_Node000004" title=" " alt="" coords="629,253,488,365,485,361,626,249"/>
+<area shape="poly" id="edge17_Node000013_Node000011" title=" " alt="" coords="644,251,640,285,635,285,638,251"/>
+<area shape="poly" id="edge20_Node000014_Node000005" title=" " alt="" coords="500,180,331,227,329,221,499,175"/>
+<area shape="poly" id="edge23_Node000014_Node000009" title=" " alt="" coords="516,180,420,222,418,217,514,175"/>
+<area shape="poly" id="edge21_Node000014_Node000011" title=" " alt="" coords="546,177,554,211,571,249,589,270,608,288,605,292,585,274,567,252,549,213,540,178"/>
+<area shape="poly" id="edge22_Node000014_Node000013" title=" " alt="" coords="559,175,616,215,613,219,556,180"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="443,225,506,251"/>
+<area shape="poly" id="edge19_Node000014_Node000015" title=" " alt="" coords="532,179,497,217,493,213,528,176"/>
+</map>

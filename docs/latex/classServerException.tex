@@ -11,8 +11,7 @@
 
 
 
-Граф наследования\+:Server\+Exception\+:
-\nopagebreak
+Граф наследования\+:Server\+Exception\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -21,8 +20,7 @@
 \end{figure}
 
 
-Граф связей класса Server\+Exception\+:
-\nopagebreak
+Граф связей класса Server\+Exception\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -32,30 +30,70 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classServerException_ace37485e4a8893f3d5d122adc225f6a6}\label{classServerException_ace37485e4a8893f3d5d122adc225f6a6} 
-{\bfseries Server\+Exception} (std\+::string message, bool is\+Critical)
+\mbox{\hyperlink{classServerException_ace37485e4a8893f3d5d122adc225f6a6}{Server\+Exception}} (std\+::string message, bool \mbox{\hyperlink{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc}{is\+Critical}})
+\begin{DoxyCompactList}\small\item\em Конструктор исключения сервера. \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classServerException_a87fdb3872dc7c451671848b7f9f29948}{what}} () const noexcept override
 \item 
-\Hypertarget{classServerException_a87fdb3872dc7c451671848b7f9f29948}\label{classServerException_a87fdb3872dc7c451671848b7f9f29948} 
-const char \texorpdfstring{$\ast$}{*} {\bfseries what} () const noexcept override
-\item 
-\Hypertarget{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc}\label{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc} 
-bool {\bfseries is\+Critical} () const
+bool \mbox{\hyperlink{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc}{is\+Critical}} () const
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{classServerException_a0c2fcf38707c97f8a845f7b3f37b263b}\label{classServerException_a0c2fcf38707c97f8a845f7b3f37b263b} 
 std\+::string {\bfseries msg}
-\item 
+\begin{DoxyCompactList}\small\item\em Текст сообщения об ошибке \end{DoxyCompactList}\item 
 \Hypertarget{classServerException_ac83de58a99b0f61e7e09069976469eca}\label{classServerException_ac83de58a99b0f61e7e09069976469eca} 
 bool {\bfseries critical}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Признак критической ошибки \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Подробное описание}
 Класс исключений сервера 
 
+Наследуется от std\+::exception, хранит сообщение и признак критичности. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classServerException_ace37485e4a8893f3d5d122adc225f6a6}\label{classServerException_ace37485e4a8893f3d5d122adc225f6a6} 
+\index{ServerException@{ServerException}!ServerException@{ServerException}}
+\index{ServerException@{ServerException}!ServerException@{ServerException}}
+\doxysubsubsection{\texorpdfstring{ServerException()}{ServerException()}}
+{\footnotesize\ttfamily Server\+Exception\+::\+Server\+Exception (\begin{DoxyParamCaption}\item[{std\+::string}]{message,  }\item[{bool}]{is\+Critical }\end{DoxyParamCaption})}
+
+
+
+Конструктор исключения сервера. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em message} & Текст ошибки. \\
+\hline
+\mbox{\texttt{ in}}  & {\em is\+Critical} & Флаг критичности. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc}\label{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc} 
+\index{ServerException@{ServerException}!isCritical@{isCritical}}
+\index{isCritical@{isCritical}!ServerException@{ServerException}}
+\doxysubsubsection{\texorpdfstring{isCritical()}{isCritical()}}
+{\footnotesize\ttfamily bool Server\+Exception\+::is\+Critical (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+\begin{DoxyReturn}{Возвращает}
+true, если ошибка критическая. 
+\end{DoxyReturn}
+\Hypertarget{classServerException_a87fdb3872dc7c451671848b7f9f29948}\label{classServerException_a87fdb3872dc7c451671848b7f9f29948} 
+\index{ServerException@{ServerException}!what@{what}}
+\index{what@{what}!ServerException@{ServerException}}
+\doxysubsubsection{\texorpdfstring{what()}{what()}}
+{\footnotesize\ttfamily const char \texorpdfstring{$\ast$}{*} Server\+Exception\+::what (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [noexcept]}}
+
+\begin{DoxyReturn}{Возвращает}
+C-\/строка с описанием ошибки. 
+\end{DoxyReturn}
+
+
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
-Server\+Exception.\+h\item 
+\mbox{\hyperlink{ServerException_8h}{Server\+Exception.\+h}}\item 
 Server\+Exception.\+cpp\end{DoxyCompactItemize}

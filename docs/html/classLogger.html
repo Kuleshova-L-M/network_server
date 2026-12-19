@@ -85,22 +85,89 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
-<tr class="memitem:a0a05ff69f854770ba73be8da23087c6f" id="r_a0a05ff69f854770ba73be8da23087c6f"><td class="memItemLeft" align="right" valign="top"><a id="a0a05ff69f854770ba73be8da23087c6f" name="a0a05ff69f854770ba73be8da23087c6f"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>Logger</b> (const std::string &amp;file)</td></tr>
+<tr class="memitem:a0a05ff69f854770ba73be8da23087c6f" id="r_a0a05ff69f854770ba73be8da23087c6f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLogger.html#a0a05ff69f854770ba73be8da23087c6f">Logger</a> (const std::string &amp;file)</td></tr>
+<tr class="memdesc:a0a05ff69f854770ba73be8da23087c6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создаёт объект журнала.  <br /></td></tr>
 <tr class="separator:a0a05ff69f854770ba73be8da23087c6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72294192ffc0fc71a62b68e881b85199" id="r_a72294192ffc0fc71a62b68e881b85199"><td class="memItemLeft" align="right" valign="top"><a id="a72294192ffc0fc71a62b68e881b85199" name="a72294192ffc0fc71a62b68e881b85199"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>write</b> (const std::string &amp;msg, bool critical)</td></tr>
+<tr class="memitem:a72294192ffc0fc71a62b68e881b85199" id="r_a72294192ffc0fc71a62b68e881b85199"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLogger.html#a72294192ffc0fc71a62b68e881b85199">write</a> (const std::string &amp;msg, bool critical)</td></tr>
+<tr class="memdesc:a72294192ffc0fc71a62b68e881b85199"><td class="mdescLeft">&#160;</td><td class="mdescRight">Записывает сообщение в журнал.  <br /></td></tr>
 <tr class="separator:a72294192ffc0fc71a62b68e881b85199"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Закрытые данные</h2></td></tr>
 <tr class="memitem:af37c5f92d8afc2d1213c576f5e667a8e" id="r_af37c5f92d8afc2d1213c576f5e667a8e"><td class="memItemLeft" align="right" valign="top"><a id="af37c5f92d8afc2d1213c576f5e667a8e" name="af37c5f92d8afc2d1213c576f5e667a8e"></a>
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>logFilePath</b></td></tr>
+<tr class="memdesc:af37c5f92d8afc2d1213c576f5e667a8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Путь к файлу журнала <br /></td></tr>
 <tr class="separator:af37c5f92d8afc2d1213c576f5e667a8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
 <div class="textblock"><p>Класс журнала работы </p>
-</div><hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<p>Дописывает строки с меткой времени и уровнем [INFO] или [CRITICAL] в файл. </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a0a05ff69f854770ba73be8da23087c6f" name="a0a05ff69f854770ba73be8da23087c6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a05ff69f854770ba73be8da23087c6f">&#9670;&#160;</a></span>Logger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Logger::Logger </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>file</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создаёт объект журнала. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">file</td><td>Путь к файлу журнала. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a72294192ffc0fc71a62b68e881b85199" name="a72294192ffc0fc71a62b68e881b85199"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72294192ffc0fc71a62b68e881b85199">&#9670;&#160;</a></span>write()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Logger::write </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>msg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>critical</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Записывает сообщение в журнал. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">msg</td><td>Текст сообщения. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">critical</td><td>Признак критической ошибки. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
 <li><a class="el" href="Logger_8h_source.html">Logger.h</a></li>
 <li><b>Logger.cpp</b></li>
 </ul>

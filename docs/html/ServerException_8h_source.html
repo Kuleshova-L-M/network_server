@@ -78,21 +78,29 @@ $(document).ready(function() { init_codefold(0); });
   <div class="headertitle"><div class="title">ServerException.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;exception&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="foldopen" id="foldopen00007" data-start="{" data-end="};">
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classServerException.html">    7</a></span><span class="keyword">class </span><a class="code hl_class" href="classServerException.html">ServerException</a> : <span class="keyword">public</span> std::exception {</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    std::string msg;</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    <span class="keywordtype">bool</span> critical;</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <a class="code hl_class" href="classServerException.html">ServerException</a>(std::string message, <span class="keywordtype">bool</span> isCritical);</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">const</span> <span class="keywordtype">char</span>* what() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keywordtype">bool</span> isCritical()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> critical; }</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>};</div>
+<a href="ServerException_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;exception&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classServerException.html">   17</a></span><span class="keyword">class </span><a class="code hl_class" href="classServerException.html">ServerException</a> : <span class="keyword">public</span> std::exception {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classServerException.html#a0c2fcf38707c97f8a845f7b3f37b263b">   19</a></span>    std::string <a class="code hl_variable" href="classServerException.html#a0c2fcf38707c97f8a845f7b3f37b263b">msg</a>; </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classServerException.html#ac83de58a99b0f61e7e09069976469eca">   20</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classServerException.html#ac83de58a99b0f61e7e09069976469eca">critical</a>;   </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <a class="code hl_class" href="classServerException.html">ServerException</a>(std::string message, <span class="keywordtype">bool</span> <a class="code hl_function" href="classServerException.html#a787d33aa3e56f9442b63eba3bb6a43dc">isCritical</a>);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classServerException.html#a87fdb3872dc7c451671848b7f9f29948">what</a>() const noexcept override;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classServerException.html#a787d33aa3e56f9442b63eba3bb6a43dc">   33</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classServerException.html#a787d33aa3e56f9442b63eba3bb6a43dc">isCritical</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classServerException.html#ac83de58a99b0f61e7e09069976469eca">critical</a>; }</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>};</div>
 </div>
-<div class="ttc" id="aclassServerException_html"><div class="ttname"><a href="classServerException.html">ServerException</a></div><div class="ttdoc">Класс исключений сервера</div><div class="ttdef"><b>Definition</b> ServerException.h:7</div></div>
+<div class="ttc" id="aclassServerException_html"><div class="ttname"><a href="classServerException.html">ServerException</a></div><div class="ttdoc">Класс исключений сервера</div><div class="ttdef"><b>Definition</b> ServerException.h:17</div></div>
+<div class="ttc" id="aclassServerException_html_a0c2fcf38707c97f8a845f7b3f37b263b"><div class="ttname"><a href="classServerException.html#a0c2fcf38707c97f8a845f7b3f37b263b">ServerException::msg</a></div><div class="ttdeci">std::string msg</div><div class="ttdoc">Текст сообщения об ошибке</div><div class="ttdef"><b>Definition</b> ServerException.h:19</div></div>
+<div class="ttc" id="aclassServerException_html_a787d33aa3e56f9442b63eba3bb6a43dc"><div class="ttname"><a href="classServerException.html#a787d33aa3e56f9442b63eba3bb6a43dc">ServerException::isCritical</a></div><div class="ttdeci">bool isCritical() const</div><div class="ttdef"><b>Definition</b> ServerException.h:33</div></div>
+<div class="ttc" id="aclassServerException_html_a87fdb3872dc7c451671848b7f9f29948"><div class="ttname"><a href="classServerException.html#a87fdb3872dc7c451671848b7f9f29948">ServerException::what</a></div><div class="ttdeci">const char * what() const noexcept override</div><div class="ttdef"><b>Definition</b> ServerException.cpp:6</div></div>
+<div class="ttc" id="aclassServerException_html_ac83de58a99b0f61e7e09069976469eca"><div class="ttname"><a href="classServerException.html#ac83de58a99b0f61e7e09069976469eca">ServerException::critical</a></div><div class="ttdeci">bool critical</div><div class="ttdoc">Признак критической ошибки</div><div class="ttdef"><b>Definition</b> ServerException.h:20</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

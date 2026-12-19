@@ -1,3 +1,11 @@
+/** @file
+ * @author Кулешова Л.М. (25ПИ1)
+ * @version 1.0
+ * @date 20.11.2026
+ * @copyright ПГУ
+ * @warning Учебный проект vcalc_server
+ * @brief Точка входа программы сервера
+ */
 #include <iostream>
 #include "ConfigHandler.h"
 #include "Server.h"

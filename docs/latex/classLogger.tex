@@ -12,24 +12,62 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classLogger_a0a05ff69f854770ba73be8da23087c6f}\label{classLogger_a0a05ff69f854770ba73be8da23087c6f} 
-{\bfseries Logger} (const std\+::string \&file)
-\item 
-\Hypertarget{classLogger_a72294192ffc0fc71a62b68e881b85199}\label{classLogger_a72294192ffc0fc71a62b68e881b85199} 
-void {\bfseries write} (const std\+::string \&msg, bool critical)
-\end{DoxyCompactItemize}
+\mbox{\hyperlink{classLogger_a0a05ff69f854770ba73be8da23087c6f}{Logger}} (const std\+::string \&file)
+\begin{DoxyCompactList}\small\item\em Создаёт объект журнала. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_a72294192ffc0fc71a62b68e881b85199}{write}} (const std\+::string \&msg, bool critical)
+\begin{DoxyCompactList}\small\item\em Записывает сообщение в журнал. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{classLogger_af37c5f92d8afc2d1213c576f5e667a8e}\label{classLogger_af37c5f92d8afc2d1213c576f5e667a8e} 
 std\+::string {\bfseries log\+File\+Path}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Путь к файлу журнала \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Подробное описание}
 Класс журнала работы 
 
+Дописывает строки с меткой времени и уровнем \mbox{[}INFO\mbox{]} или \mbox{[}CRITICAL\mbox{]} в файл. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classLogger_a0a05ff69f854770ba73be8da23087c6f}\label{classLogger_a0a05ff69f854770ba73be8da23087c6f} 
+\index{Logger@{Logger}!Logger@{Logger}}
+\index{Logger@{Logger}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{Logger()}{Logger()}}
+{\footnotesize\ttfamily Logger\+::\+Logger (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file }\end{DoxyParamCaption})}
+
+
+
+Создаёт объект журнала. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em file} & Путь к файлу журнала. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classLogger_a72294192ffc0fc71a62b68e881b85199}\label{classLogger_a72294192ffc0fc71a62b68e881b85199} 
+\index{Logger@{Logger}!write@{write}}
+\index{write@{write}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{write()}{write()}}
+{\footnotesize\ttfamily void Logger\+::write (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg,  }\item[{bool}]{critical }\end{DoxyParamCaption})}
+
+
+
+Записывает сообщение в журнал. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em msg} & Текст сообщения. \\
+\hline
+\mbox{\texttt{ in}}  & {\em critical} & Признак критической ошибки. \\
+\hline
+\end{DoxyParams}
+
+
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
-Logger.\+h\item 
+\mbox{\hyperlink{Logger_8h}{Logger.\+h}}\item 
 Logger.\+cpp\end{DoxyCompactItemize}

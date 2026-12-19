@@ -1,0 +1,127 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Сетевой сервер vcalc_server: Исходный файл ConfigHandler.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Сетевой сервер vcalc_server<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Программная реализация сетевого сервера</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">ConfigHandler.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="ConfigHandler_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;boost/program_options.hpp&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">namespace </span>po = boost::program_options;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classConfigHandler.html">   20</a></span><span class="keyword">class </span><a class="code hl_class" href="classConfigHandler.html">ConfigHandler</a> {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classConfigHandler.html#a0a423d65fba4e437da53ff3d29c9ba8a">   22</a></span>    std::string <a class="code hl_variable" href="classConfigHandler.html#a0a423d65fba4e437da53ff3d29c9ba8a">configFile</a>; </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classConfigHandler.html#af27c1ecc5e9e4a72be00714b3fa692a3">   23</a></span>    std::string <a class="code hl_variable" href="classConfigHandler.html#af27c1ecc5e9e4a72be00714b3fa692a3">logFile</a>;    </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classConfigHandler.html#aae8046f82d4c89fc485e90b972140e10">   24</a></span>    uint16_t <a class="code hl_variable" href="classConfigHandler.html#aae8046f82d4c89fc485e90b972140e10">port</a>;          </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classConfigHandler.html#aa959036ec33867504fed13838129079f">   25</a></span>    po::options_description <a class="code hl_variable" href="classConfigHandler.html#aa959036ec33867504fed13838129079f">desc</a>; </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_function" href="classConfigHandler.html#a6982ea5727629d7f99f314e2884c5346">ConfigHandler</a>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classConfigHandler.html#aac7a2a2a66ba566dac0e5d4fa130de2f">parse</a>(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>* argv[]);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classConfigHandler.html#ac78fb697604355ac6bd2b0cbf7f6615e">printHelp</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classConfigHandler.html#a6949a71eaa752e62d65101e81f5ef698">   42</a></span>    std::string <a class="code hl_function" href="classConfigHandler.html#a6949a71eaa752e62d65101e81f5ef698">getConfigFile</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classConfigHandler.html#a0a423d65fba4e437da53ff3d29c9ba8a">configFile</a>; }</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classConfigHandler.html#a704b94c753c26e79a93dc8aaf8f42512">   45</a></span>    std::string <a class="code hl_function" href="classConfigHandler.html#a704b94c753c26e79a93dc8aaf8f42512">getLogFile</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classConfigHandler.html#af27c1ecc5e9e4a72be00714b3fa692a3">logFile</a>; }</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classConfigHandler.html#a9c9ab088bcab2f715e95ec1c2e25940a">   48</a></span>    uint16_t <a class="code hl_function" href="classConfigHandler.html#a9c9ab088bcab2f715e95ec1c2e25940a">getPort</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classConfigHandler.html#aae8046f82d4c89fc485e90b972140e10">port</a>; }</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>};</div>
+</div>
+<div class="ttc" id="aclassConfigHandler_html"><div class="ttname"><a href="classConfigHandler.html">ConfigHandler</a></div><div class="ttdoc">Класс обработки параметров командной строки и конфигурации</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:20</div></div>
+<div class="ttc" id="aclassConfigHandler_html_a0a423d65fba4e437da53ff3d29c9ba8a"><div class="ttname"><a href="classConfigHandler.html#a0a423d65fba4e437da53ff3d29c9ba8a">ConfigHandler::configFile</a></div><div class="ttdeci">std::string configFile</div><div class="ttdoc">Путь к файлу базы клиентов</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:22</div></div>
+<div class="ttc" id="aclassConfigHandler_html_a6949a71eaa752e62d65101e81f5ef698"><div class="ttname"><a href="classConfigHandler.html#a6949a71eaa752e62d65101e81f5ef698">ConfigHandler::getConfigFile</a></div><div class="ttdeci">std::string getConfigFile() const</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:42</div></div>
+<div class="ttc" id="aclassConfigHandler_html_a6982ea5727629d7f99f314e2884c5346"><div class="ttname"><a href="classConfigHandler.html#a6982ea5727629d7f99f314e2884c5346">ConfigHandler::ConfigHandler</a></div><div class="ttdeci">ConfigHandler()</div><div class="ttdoc">Инициализирует параметры значениями по умолчанию (порт 33333).</div><div class="ttdef"><b>Definition</b> ConfigHandler.cpp:4</div></div>
+<div class="ttc" id="aclassConfigHandler_html_a704b94c753c26e79a93dc8aaf8f42512"><div class="ttname"><a href="classConfigHandler.html#a704b94c753c26e79a93dc8aaf8f42512">ConfigHandler::getLogFile</a></div><div class="ttdeci">std::string getLogFile() const</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:45</div></div>
+<div class="ttc" id="aclassConfigHandler_html_a9c9ab088bcab2f715e95ec1c2e25940a"><div class="ttname"><a href="classConfigHandler.html#a9c9ab088bcab2f715e95ec1c2e25940a">ConfigHandler::getPort</a></div><div class="ttdeci">uint16_t getPort() const</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:48</div></div>
+<div class="ttc" id="aclassConfigHandler_html_aa959036ec33867504fed13838129079f"><div class="ttname"><a href="classConfigHandler.html#aa959036ec33867504fed13838129079f">ConfigHandler::desc</a></div><div class="ttdeci">po::options_description desc</div><div class="ttdoc">Описание допустимых параметров CLI.</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:25</div></div>
+<div class="ttc" id="aclassConfigHandler_html_aac7a2a2a66ba566dac0e5d4fa130de2f"><div class="ttname"><a href="classConfigHandler.html#aac7a2a2a66ba566dac0e5d4fa130de2f">ConfigHandler::parse</a></div><div class="ttdeci">bool parse(int argc, char *argv[])</div><div class="ttdoc">Разбирает аргументы командной строки.</div><div class="ttdef"><b>Definition</b> ConfigHandler.cpp:14</div></div>
+<div class="ttc" id="aclassConfigHandler_html_aae8046f82d4c89fc485e90b972140e10"><div class="ttname"><a href="classConfigHandler.html#aae8046f82d4c89fc485e90b972140e10">ConfigHandler::port</a></div><div class="ttdeci">uint16_t port</div><div class="ttdoc">TCP-порт сервера</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:24</div></div>
+<div class="ttc" id="aclassConfigHandler_html_ac78fb697604355ac6bd2b0cbf7f6615e"><div class="ttname"><a href="classConfigHandler.html#ac78fb697604355ac6bd2b0cbf7f6615e">ConfigHandler::printHelp</a></div><div class="ttdeci">void printHelp() const</div><div class="ttdoc">Выводит справку по параметрам командной строки в stdout.</div><div class="ttdef"><b>Definition</b> ConfigHandler.cpp:30</div></div>
+<div class="ttc" id="aclassConfigHandler_html_af27c1ecc5e9e4a72be00714b3fa692a3"><div class="ttname"><a href="classConfigHandler.html#af27c1ecc5e9e4a72be00714b3fa692a3">ConfigHandler::logFile</a></div><div class="ttdeci">std::string logFile</div><div class="ttdoc">Путь к файлу журнала</div><div class="ttdef"><b>Definition</b> ConfigHandler.h:23</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<map id="Server.h" name="Server.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл сетевого сервера" alt="" coords="212,5,287,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,101,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,33,99,76,97,71,217,28"/>
+<area shape="rect" id="Node000003" href="$ConfigHandler_8h.html" title="Заголовочный файл модуля параметров командной строки и конфигурации" alt="" coords="516,79,641,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="288,25,513,73,512,78,287,30"/>
+<area shape="rect" id="Node000007" href="$Logger_8h.html" title="Заголовочный файл модуля журнала работы" alt="" coords="75,152,152,177"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="232,33,203,54,173,81,148,111,129,141,124,138,144,108,169,77,199,50,229,29"/>
+<area shape="rect" id="Node000009" href="$UserBase_8h.html" title="Заголовочный файл базы данных пользователей" alt="" coords="251,225,347,251"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="245,32,231,64,227,84,228,104,238,135,252,164,283,213,279,216,247,167,233,137,223,104,222,83,226,63,240,30"/>
+<area shape="rect" id="Node000011" href="$Authenticator_8h.html" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="365,152,486,177"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="288,28,334,47,378,77,402,107,418,138,413,140,397,109,374,81,331,52,286,33"/>
+<area shape="rect" id="Node000012" href="$DataProcessor_8h.html" title="Заголовочный файл обработчика данных и вычислений" alt="" coords="237,79,363,104"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="260,29,286,66,282,69,256,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="351,299,409,324"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="587,104,597,138,598,159,592,178,576,202,557,223,513,257,465,282,423,300,421,295,463,278,510,253,553,219,572,199,587,176,592,158,592,139,582,105"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="511,152,577,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="575,106,558,141,553,138,571,103"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="652,152,852,177"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="608,102,712,144,710,149,606,106"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="130,175,178,210,240,248,291,273,339,292,337,297,288,278,237,253,175,214,127,180"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="77,225,150,251"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="116,178,116,212,111,212,111,178"/>
+<area shape="poly" id="edge10_Node000009_Node000004" title=" " alt="" coords="313,249,358,288,355,292,310,253"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="273,299,324,324"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="301,251,301,285,296,285,296,251"/>
+<area shape="poly" id="edge13_Node000011_Node000004" title=" " alt="" coords="424,179,390,286,385,285,419,177"/>
+<area shape="poly" id="edge14_Node000011_Node000009" title=" " alt="" coords="406,180,333,221,330,216,404,175"/>
+<area shape="poly" id="edge17_Node000012_Node000005" title=" " alt="" coords="340,101,498,147,497,152,338,107"/>
+<area shape="poly" id="edge20_Node000012_Node000007" title=" " alt="" coords="271,107,157,149,156,145,269,102"/>
+<area shape="poly" id="edge18_Node000012_Node000009" title=" " alt="" coords="293,106,280,127,269,153,268,168,271,184,284,212,279,215,266,185,263,168,264,151,275,124,289,103"/>
+<area shape="poly" id="edge19_Node000012_Node000011" title=" " alt="" coords="321,102,394,143,392,147,319,106"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="278,152,341,177"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="304,104,309,138,303,139,299,105"/>
+</map>

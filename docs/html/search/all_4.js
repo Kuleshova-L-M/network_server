@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['server_0',['Server',['../classServer.html',1,'']]],
-  ['serverexception_1',['ServerException',['../classServerException.html',1,'']]]
+  ['iscritical_0',['isCritical',['../classServerException.html#a787d33aa3e56f9442b63eba3bb6a43dc',1,'ServerException']]]
 ];

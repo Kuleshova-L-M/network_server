@@ -12,42 +12,93 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classConfigHandler_aac7a2a2a66ba566dac0e5d4fa130de2f}\label{classConfigHandler_aac7a2a2a66ba566dac0e5d4fa130de2f} 
-bool {\bfseries parse} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
-\item 
+\Hypertarget{classConfigHandler_a6982ea5727629d7f99f314e2884c5346}\label{classConfigHandler_a6982ea5727629d7f99f314e2884c5346} 
+{\bfseries Config\+Handler} ()
+\begin{DoxyCompactList}\small\item\em Инициализирует параметры значениями по умолчанию (порт 33333). \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classConfigHandler_aac7a2a2a66ba566dac0e5d4fa130de2f}{parse}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
+\begin{DoxyCompactList}\small\item\em Разбирает аргументы командной строки. \end{DoxyCompactList}\item 
 \Hypertarget{classConfigHandler_ac78fb697604355ac6bd2b0cbf7f6615e}\label{classConfigHandler_ac78fb697604355ac6bd2b0cbf7f6615e} 
 void {\bfseries print\+Help} () const
+\begin{DoxyCompactList}\small\item\em Выводит справку по параметрам командной строки в stdout. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classConfigHandler_a6949a71eaa752e62d65101e81f5ef698}{get\+Config\+File}} () const
 \item 
-\Hypertarget{classConfigHandler_a6949a71eaa752e62d65101e81f5ef698}\label{classConfigHandler_a6949a71eaa752e62d65101e81f5ef698} 
-std\+::string {\bfseries get\+Config\+File} () const
+std\+::string \mbox{\hyperlink{classConfigHandler_a704b94c753c26e79a93dc8aaf8f42512}{get\+Log\+File}} () const
 \item 
-\Hypertarget{classConfigHandler_a704b94c753c26e79a93dc8aaf8f42512}\label{classConfigHandler_a704b94c753c26e79a93dc8aaf8f42512} 
-std\+::string {\bfseries get\+Log\+File} () const
-\item 
-\Hypertarget{classConfigHandler_a9c9ab088bcab2f715e95ec1c2e25940a}\label{classConfigHandler_a9c9ab088bcab2f715e95ec1c2e25940a} 
-uint16\+\_\+t {\bfseries get\+Port} () const
+uint16\+\_\+t \mbox{\hyperlink{classConfigHandler_a9c9ab088bcab2f715e95ec1c2e25940a}{get\+Port}} () const
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{classConfigHandler_a0a423d65fba4e437da53ff3d29c9ba8a}\label{classConfigHandler_a0a423d65fba4e437da53ff3d29c9ba8a} 
 std\+::string {\bfseries config\+File}
-\item 
+\begin{DoxyCompactList}\small\item\em Путь к файлу базы клиентов \end{DoxyCompactList}\item 
 \Hypertarget{classConfigHandler_af27c1ecc5e9e4a72be00714b3fa692a3}\label{classConfigHandler_af27c1ecc5e9e4a72be00714b3fa692a3} 
 std\+::string {\bfseries log\+File}
-\item 
+\begin{DoxyCompactList}\small\item\em Путь к файлу журнала \end{DoxyCompactList}\item 
 \Hypertarget{classConfigHandler_aae8046f82d4c89fc485e90b972140e10}\label{classConfigHandler_aae8046f82d4c89fc485e90b972140e10} 
 uint16\+\_\+t {\bfseries port}
-\item 
+\begin{DoxyCompactList}\small\item\em TCP-\/порт сервера \end{DoxyCompactList}\item 
 \Hypertarget{classConfigHandler_aa959036ec33867504fed13838129079f}\label{classConfigHandler_aa959036ec33867504fed13838129079f} 
 po\+::options\+\_\+description {\bfseries desc}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Описание допустимых параметров CLI. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Подробное описание}
 Класс обработки параметров командной строки и конфигурации 
 
+Хранит пути к базе клиентов и лог-\/файлу, TCP-\/порт и разбирает CLI-\/опции. 
+
+\doxysubsection{Методы}
+\Hypertarget{classConfigHandler_a6949a71eaa752e62d65101e81f5ef698}\label{classConfigHandler_a6949a71eaa752e62d65101e81f5ef698} 
+\index{ConfigHandler@{ConfigHandler}!getConfigFile@{getConfigFile}}
+\index{getConfigFile@{getConfigFile}!ConfigHandler@{ConfigHandler}}
+\doxysubsubsection{\texorpdfstring{getConfigFile()}{getConfigFile()}}
+{\footnotesize\ttfamily std\+::string Config\+Handler\+::get\+Config\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+\begin{DoxyReturn}{Возвращает}
+Путь к файлу конфигурации пользователей. 
+\end{DoxyReturn}
+\Hypertarget{classConfigHandler_a704b94c753c26e79a93dc8aaf8f42512}\label{classConfigHandler_a704b94c753c26e79a93dc8aaf8f42512} 
+\index{ConfigHandler@{ConfigHandler}!getLogFile@{getLogFile}}
+\index{getLogFile@{getLogFile}!ConfigHandler@{ConfigHandler}}
+\doxysubsubsection{\texorpdfstring{getLogFile()}{getLogFile()}}
+{\footnotesize\ttfamily std\+::string Config\+Handler\+::get\+Log\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+\begin{DoxyReturn}{Возвращает}
+Путь к файлу журнала. 
+\end{DoxyReturn}
+\Hypertarget{classConfigHandler_a9c9ab088bcab2f715e95ec1c2e25940a}\label{classConfigHandler_a9c9ab088bcab2f715e95ec1c2e25940a} 
+\index{ConfigHandler@{ConfigHandler}!getPort@{getPort}}
+\index{getPort@{getPort}!ConfigHandler@{ConfigHandler}}
+\doxysubsubsection{\texorpdfstring{getPort()}{getPort()}}
+{\footnotesize\ttfamily uint16\+\_\+t Config\+Handler\+::get\+Port (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+\begin{DoxyReturn}{Возвращает}
+Номер TCP-\/порта сервера. 
+\end{DoxyReturn}
+\Hypertarget{classConfigHandler_aac7a2a2a66ba566dac0e5d4fa130de2f}\label{classConfigHandler_aac7a2a2a66ba566dac0e5d4fa130de2f} 
+\index{ConfigHandler@{ConfigHandler}!parse@{parse}}
+\index{parse@{parse}!ConfigHandler@{ConfigHandler}}
+\doxysubsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily bool Config\+Handler\+::parse (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}}]{argv\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})}
+
+
+
+Разбирает аргументы командной строки. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em argc} & Количество аргументов. \\
+\hline
+\mbox{\texttt{ in}}  & {\em argv} & Массив аргументов. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+false при запросе справки или ошибке разбора, иначе true. 
+\end{DoxyReturn}
+
+
 Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
 \item 
-Config\+Handler.\+h\item 
+\mbox{\hyperlink{ConfigHandler_8h}{Config\+Handler.\+h}}\item 
 Config\+Handler.\+cpp\end{DoxyCompactItemize}

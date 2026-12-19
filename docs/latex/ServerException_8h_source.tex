@@ -1,17 +1,21 @@
 \doxysection{Server\+Exception.\+h}
-\hypertarget{ServerException_8h_source}{}\label{ServerException_8h_source}
+\hypertarget{ServerException_8h_source}{}\label{ServerException_8h_source}\mbox{\hyperlink{ServerException_8h}{См. документацию.}}
 \begin{DoxyCode}{0}
-\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
-\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <exception>}}
-\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
-\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classServerException}{ServerException}}\ :\ \textcolor{keyword}{public}\ std::exception\ \{}
-\DoxyCodeLine{00008\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00009\ \ \ \ \ std::string\ msg;}
-\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keywordtype}{bool}\ critical;}
-\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00012\ \ \ \ \ \mbox{\hyperlink{classServerException}{ServerException}}(std::string\ message,\ \textcolor{keywordtype}{bool}\ isCritical);}
-\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ what()\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{bool}\ isCritical()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ critical;\ \}}
-\DoxyCodeLine{00015\ \};}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <exception>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classServerException}{ServerException}}\ :\ \textcolor{keyword}{public}\ std::exception\ \{}
+\DoxyCodeLine{00018\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00019\ \ \ \ \ std::string\ \mbox{\hyperlink{classServerException_a0c2fcf38707c97f8a845f7b3f37b263b}{msg}};\ }
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classServerException_ac83de58a99b0f61e7e09069976469eca}{critical}};\ \ \ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00027\ \ \ \ \ \mbox{\hyperlink{classServerException}{ServerException}}(std::string\ message,\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc}{isCritical}});}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ \mbox{\hyperlink{classServerException_a87fdb3872dc7c451671848b7f9f29948}{what}}()\ const\ noexcept\ override;}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classServerException_a787d33aa3e56f9442b63eba3bb6a43dc}{isCritical}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classServerException_ac83de58a99b0f61e7e09069976469eca}{critical}};\ \}}
+\DoxyCodeLine{00034\ \};}
 
 \end{DoxyCode}

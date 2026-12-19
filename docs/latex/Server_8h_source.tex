@@ -1,25 +1,28 @@
 \doxysection{Server.\+h}
-\hypertarget{Server_8h_source}{}\label{Server_8h_source}
+\hypertarget{Server_8h_source}{}\label{Server_8h_source}\mbox{\hyperlink{Server_8h}{См. документацию.}}
 \begin{DoxyCode}{0}
-\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
-\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <netinet/in.h>}}
-\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}ConfigHandler.h"{}}}
-\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}Logger.h"{}}}
-\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}UserBase.h"{}}}
-\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}Authenticator.h"{}}}
-\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}DataProcessor.h"{}}}
-\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classServer}{Server}}\ \{}
-\DoxyCodeLine{00012\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{int}\ server\_socket;}
-\DoxyCodeLine{00014\ \ \ \ \ uint16\_t\ port;}
-\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{classConfigHandler}{ConfigHandler}}\ config;}
-\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classLogger}{Logger}}\ logger;}
-\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classUserBase}{UserBase}}\ users;}
-\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classAuthenticator}{Authenticator}}\ auth;}
-\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classDataProcessor}{DataProcessor}}\ calc;}
-\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classServer}{Server}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classConfigHandler}{ConfigHandler}}\&\ cfg);}
-\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{void}\ start();}
-\DoxyCodeLine{00023\ \};}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <netinet/in.h>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ConfigHandler_8h}{ConfigHandler.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Logger_8h}{Logger.h}}"{}}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{UserBase_8h}{UserBase.h}}"{}}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Authenticator_8h}{Authenticator.h}}"{}}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{DataProcessor_8h}{DataProcessor.h}}"{}}}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classServer}{Server}}\ \{}
+\DoxyCodeLine{00023\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classServer_a597fe0c56c29950a94d078d362fed51a}{server\_socket}};\ \ \ \ }
+\DoxyCodeLine{00025\ \ \ \ \ uint16\_t\ \mbox{\hyperlink{classServer_ac292d5c069932d3f3c4367b1a47841ab}{port}};\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{classConfigHandler}{ConfigHandler}}\ \mbox{\hyperlink{classServer_a1ae7804744f72c7b71ba30c7c729b7da}{config}};\ }
+\DoxyCodeLine{00027\ \ \ \ \ \mbox{\hyperlink{classLogger}{Logger}}\ \mbox{\hyperlink{classServer_ab50b5b20130564ba7e9a12032070882f}{logger}};\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{classUserBase}{UserBase}}\ \mbox{\hyperlink{classServer_a6f21faec3ff3bbbec2d2ee929c9ea523}{users}};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00029\ \ \ \ \ \mbox{\hyperlink{classAuthenticator}{Authenticator}}\ \mbox{\hyperlink{classServer_a32733a516a0bcdd25eb12a5a7228c144}{auth}};\ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ \mbox{\hyperlink{classDataProcessor}{DataProcessor}}\ \mbox{\hyperlink{classServer_ab5c792ce99047b4de3224a2c8d353b62}{calc}};\ \ \ }
+\DoxyCodeLine{00031\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classServer}{Server}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classConfigHandler}{ConfigHandler}}\&\ cfg);}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classServer_a7eac07d2582fa01c2671362efa955b31}{start}}();}
+\DoxyCodeLine{00040\ \};}
 
 \end{DoxyCode}

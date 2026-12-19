@@ -1,0 +1,14 @@
+<map id="UserBase.h" name="UserBase.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл базы данных пользователей" alt="" coords="97,5,193,31"/>
+<area shape="rect" id="Node000002" href="$Authenticator_8h.html" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="84,79,205,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,44,147,79,142,79,142,44"/>
+<area shape="rect" id="Node000003" href="$DataProcessor_8h.html" title="Заголовочный файл обработчика данных и вычислений" alt="" coords="5,152,132,177"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="112,40,90,57,74,80,68,98,66,118,69,151,63,152,60,118,63,97,69,77,87,54,109,36"/>
+<area shape="rect" id="Node000004" href="$Server_8h.html" title="Заголовочный файл сетевого сервера" alt="" coords="133,225,207,251"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="181,36,203,54,220,77,227,98,228,120,218,162,199,200,181,227,177,224,195,197,213,160,223,119,222,99,216,80,199,58,178,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,115,83,154,79,150,121,111"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="152,117,171,225,165,226,146,118"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="98,183,155,223,152,227,95,187"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html" title="Точка входа программы сервера" alt="" coords="129,299,211,324"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="173,264,173,299,167,299,167,264"/>
+</map>
